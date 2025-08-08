@@ -1,0 +1,33 @@
+Title,Path,Score
+MongoDB HOME,index.php,2914
+MongoDB Get Started,mongodb_get_started.php,5100
+MongoDB Query API,mongodb_query_api.php,2355
+MongoDB Create DB,mongodb_mongosh_create_database.php,2851
+MongoDB Collection,mongodb_mongosh_create_collection.php,2575
+MongoDB Insert,mongodb_mongosh_insert.php,2835
+MongoDB Find,mongodb_mongosh_find.php,3555
+MongoDB Update,mongodb_mongosh_update.php,3154
+MongoDB Delete,mongodb_mongosh_delete.php,2492
+MongoDB Query Operators,mongodb_query_operators.php,2454
+MongoDB Update Operators,mongodb_update_operators.php,2360
+MongoDB Aggregations,mongodb_aggregations_intro.php,2807
+MongoDB Aggregations,mongodb_aggregations_intro.php,2807
+$group,mongodb_aggregations_group.php,2522
+$limit,mongodb_aggregations_limit.php,2431
+$project,mongodb_aggregations_project.php,2875
+$sort,mongodb_aggregations_sort.php,2657
+$match,mongodb_aggregations_match.php,2598
+$addFields,mongodb_aggregations_addFields.php,2488
+$count,mongodb_aggregations_count.php,2492
+$lookup,mongodb_aggregations_lookup.php,2477
+$out,mongodb_aggregations_out.php,2728
+MongoDB Indexing/Search,mongodb_indexing_search.php,2789
+MongoDB Validation,mongodb_schema_validation.php,2651
+MongoDB Data API,mongodb_data_api.php,4341
+MongoDB Drivers,mongodb_drivers.php,2640
+MongoDB Node.js Driver,mongodb_nodejs_connect_database.php,3688
+MongoDB Charts,mongodb_charts.php,3061
+MongoDB Exercises,mongodb_exercises.php,2644
+MongoDB Syllabus,mongodb_syllabus.php,4512
+MongoDB Study Plan,mongodb_study_plan.php,4373
+MongoDB Certificate,mongodb_exam.php,4608

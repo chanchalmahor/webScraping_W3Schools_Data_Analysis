@@ -1,0 +1,113 @@
+Title,Path,Score
+Excel HOME,index.php,2917
+Excel Introduction,excel_introduction.php,2718
+Excel Get Started,excel_get_started.php,3084
+Excel Overview,excel_overview.php,5861
+Excel Syntax,excel_syntax.php,3628
+Excel Ranges,excel_ranges.php,5159
+Excel Fill,excel_filling.php,5964
+Filling,excel_filling.php,5964
+Double Click to Fill,excel_fill_double_click.php,3361
+Excel Move Cells,excel_move_cells.php,4495
+Excel Add Cells,excel_add_cells.php,2924
+Excel Delete Cells,excel_delete_cells.php,2732
+Excel Undo Redo,excel_undo_redo.php,3259
+Excel Formulas,excel_formulas.php,5709
+Excel Relative Reference,excel_rel_ref.php,3552
+Excel Absolute Reference,excel_abs_ref.php,2897
+Excel Arithmetic Operators,excel_addition.php,3371
+Excel Addition,excel_addition.php,3371
+Excel Subtraction,excel_subtraction.php,3179
+Excel Multiplication,excel_multiplication.php,2826
+Excel Division,excel_division.php,2876
+Excel Parentheses,excel_parantheses.php,4077
+Excel Functions,excel_functions.php,2433
+Excel Formatting,excel_formatting.php,2929
+Excel Format Painter,excel_format_painter.php,3003
+Excel Format Colors,excel_format_colors.php,4494
+Excel Format Fonts,excel_format_fonts.php,3855
+Excel Format Borders,excel_format_borders.php,3215
+Excel Format Numbers,excel_format_numbers.php,3844
+Excel Format Grids,excel_format_grids.php,2424
+Excel Format Settings,excel_format_settings.php,3309
+Excel Sort,excel_sort.php,4292
+Excel Filter,excel_filter.php,4753
+Excel Tables,excel_tables.php,3463
+Tables,excel_tables.php,3463
+Table Design,excel_table_design.php,2794
+Table Resizing,excel_table_resizing.php,4217
+Remove Duplicates,excel_table_removing_duplicates.php,3221
+Convert Table to Range,excel_convert_table_to_range.php,2676
+Table Style,excel_table_style.php,3120
+Excel Conditional Format,excel_conditional_formatting.php,3460
+Excel Highlight Cell Rules,excel_highlight_cell_rules.php,3576
+Highlight Cell Rules,excel_highlight_cell_rules.php,3576
+HCR - Greater Than,excel_cf_greater_than.php,4792
+HCR - Less Than,excel_cf_less_than.php,4953
+HCR - Between,excel_cf_between.php,3514
+HCR - Equal To,excel_cf_equal_to.php,4082
+HCR - Text That Contains,excel_cf_text_that_contains.php,5122
+HCR - Date Occurring,excel_cf_date_occurring.php,3416
+HCR - Unique Values,excel_cf_duplicate_unique.php,4120
+Excel Top Bottom Rules,excel_cf_top_bottom_rules.php,5482
+Top Bottom Rules,excel_cf_top_bottom_rules.php,5482
+Above Below Average,excel_cf_above_below_average.php,4540
+Excel Data Bars,excel_cf_data_bars.php,4019
+Excel Color Scales,excel_cf_color_scales.php,3888
+Excel Icon Sets,excel_cf_icon_sets.php,3005
+Excel Manage Rules (CF),excel_cf_manage_rules.php,3166
+Excel Charts,excel_charts.php,3484
+Charts,excel_charts.php,3484
+Bar Charts,excel_charts_bar.php,3517
+Stacked Bar Charts,excel_charts_stacked.php,3805
+Column Charts,excel_charts_cols.php,3416
+Stacked Column Charts,excel_charts_cols_stacked.php,3809
+Pie Charts,excel_charts_pie.php,4312
+Line Charts,excel_charts_line.php,4391
+Stacked Line Charts,excel_charts_line_stacked.php,3922
+100% Stacked Line Charts,excel_charts_line_stacked_100p.php,4088
+Radar Charts,excel_charts_radar.php,5182
+Excel Charts Customization,excel_charts_customization.php,3951
+Table Pivot Intro,excel_table_pivot_intro.php,4825
+Case: Poke Mart,excel_case_poke_shop.php,3543
+"Case: Poke Mart, Styling",excel_case_poke_shop_style.php,4118
+AND,excel_and.php,3973
+AVERAGE,excel_average.php,2938
+AVERAGEIF,excel_averageif.php,3227
+AVERAGEIFS,excel_averageifs.php,3497
+CONCAT,excel_concat.php,3677
+COUNT,excel_count.php,2971
+COUNTA,excel_counta.php,2764
+COUNTBLANK,excel_countblank.php,2630
+COUNTIF,excel_countif.php,3622
+COUNTIFS,excel_countifs.php,3335
+IF,excel_if.php,3420
+IFS,excel_ifs.php,3282
+LEFT,excel_left.php,3036
+LOWER,excel_lower.php,2737
+MAX,excel_max.php,3049
+MEDIAN,excel_median.php,2832
+MIN,excel_min.php,3037
+MODE,excel_mode.php,2825
+NPV,excel_npv.php,2923
+OR,excel_or.php,3809
+RAND,excel_rand.php,2771
+RIGHT,excel_right.php,2986
+STDEV.P,excel_stdevp.php,2978
+STDEV.S,excel_stdevs.php,2949
+SUM,excel_sum.php,3013
+SUMIF,excel_sumif.php,3164
+SUMIFS,excel_sumifs.php,3411
+TRIM,excel_trim.php,2992
+VLOOKUP,excel_vlookup.php,3980
+XOR,excel_xor.php,4029
+Convert Time to Seconds,excel_howto_convert_time_to_seconds.php,2732
+Difference Between Times,excel_howto_find_the_difference_between_two_times.php,3241
+NPV (Net Present Value),excel_howto_net_present_value.php,3245
+Remove Duplicates,excel_howto_remove_duplicates.php,3394
+Excel Exercises,excel_exercises.php,2639
+Excel Syllabus,excel_syllabus.php,4153
+Excel Study Plan,excel_study_plan.php,4361
+Excel Certificate,excel_exam.php,4633
+Excel Training,excel_training.php,5253
+Excel Keyboard Shortcuts,excel_keyboard_shortcuts.php,2586

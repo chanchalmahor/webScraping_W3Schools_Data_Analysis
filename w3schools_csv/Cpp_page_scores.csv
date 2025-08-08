@@ -1,0 +1,153 @@
+Title,Path,Score
+C++ HOME,default.asp,3599
+C++ Intro,cpp_intro.asp,3430
+C++ Get Started,cpp_getstarted.asp,3697
+C++ Syntax,cpp_syntax.asp,3818
+Syntax,cpp_syntax.asp,3818
+Statements,cpp_statements.asp,3276
+C++ Output,cpp_output.asp,2519
+Print Text,cpp_output.asp,2519
+Print Numbers,cpp_output_numbers.asp,2342
+New Lines,cpp_new_lines.asp,2751
+C++ Comments,cpp_comments.asp,2863
+C++ Variables,cpp_variables.asp,3289
+Declare Variables,cpp_variables.asp,3289
+Multiple Variables,cpp_variables_multiple.asp,2337
+Identifiers,cpp_variables_identifiers.asp,2525
+Constants,cpp_variables_constants.asp,2584
+Real-Life Examples,cpp_variables_reallife.asp,2646
+C++ User Input,cpp_user_input.asp,3042
+C++ Data Types,cpp_data_types.asp,2430
+Basic Data Types,cpp_data_types.asp,2430
+Numbers,cpp_data_types_numeric.asp,2755
+Booleans,cpp_data_types_bool.asp,2433
+Characters,cpp_data_types_char.asp,2484
+Strings,cpp_data_types_string.asp,2547
+The auto Keyword,cpp_auto.asp,2944
+Real-Life Example,cpp_data_types_reallife.asp,2308
+C++ Operators,cpp_operators.asp,2634
+Arithmetic,cpp_operators.asp,2634
+Assignment,cpp_operators_assignment.asp,2447
+Comparison,cpp_operators_comparison.asp,2757
+Logical,cpp_operators_logical.asp,2435
+C++ Strings,cpp_strings.asp,2506
+Strings Intro,cpp_strings.asp,2506
+Concatenation,cpp_strings_concat.asp,2742
+Numbers and Strings,cpp_strings_numbers.asp,2471
+String Length,cpp_strings_length.asp,2436
+Access Strings,cpp_strings_access.asp,2852
+Special Characters,cpp_strings_esc.asp,2649
+User Input Strings,cpp_strings_input.asp,2708
+Omitting Namespace,cpp_strings_namespace.asp,2535
+C-Style Strings,cpp_strings_cstyle.asp,2904
+C++ Math,cpp_math.asp,2611
+C++ Booleans,cpp_booleans.asp,2633
+Boolean Values,cpp_booleans.asp,2633
+Boolean Expressions,cpp_booleans_expressions.asp,2550
+Real-Life Example,cpp_booleans_reallife.asp,2858
+C++ If...Else,cpp_conditions.asp,2958
+if,cpp_conditions.asp,2958
+else,cpp_conditions_else.asp,2511
+else if,cpp_conditions_elseif.asp,2592
+Short hand if..else,cpp_conditions_shorthand.asp,2467
+Real-Life Examples,cpp_conditions_reallife.asp,2454
+C++ Switch,cpp_switch.asp,2798
+C++ While Loop,cpp_while_loop.asp,2935
+While Loop,cpp_while_loop.asp,2935
+Do/While Loop,cpp_do_while_loop.asp,3482
+Real-Life Examples,cpp_while_loop_reallife.asp,2691
+C++ For Loop,cpp_for_loop.asp,2734
+For Loop,cpp_for_loop.asp,2734
+Nested Loops,cpp_for_loop_nested.asp,2540
+The foreach Loop,cpp_for_loop_foreach.asp,2677
+Real-Life Examples,cpp_for_loop_reallife.asp,2570
+C++ Break/Continue,cpp_break.asp,2654
+C++ Arrays,cpp_arrays.asp,3016
+Arrays,cpp_arrays.asp,3016
+Arrays and Loops,cpp_arrays_loop.asp,2744
+Omit Array Size,cpp_arrays_omit.asp,3477
+Get Array Size,cpp_arrays_size.asp,3263
+Real-Life Example,cpp_arrays_reallife.asp,2399
+Multidimensional Arrays,cpp_arrays_multi.asp,3856
+C++ Structures,cpp_structs.asp,3477
+C++ Enums,cpp_enum.asp,3659
+C++ References,cpp_references.asp,2426
+Create References,cpp_references.asp,2426
+Memory Address,cpp_references_memory.asp,3142
+C++ Pointers,cpp_pointers.asp,3007
+Create Pointers,cpp_pointers.asp,3007
+Dereferencing,cpp_pointers_dereference.asp,2551
+Modify Pointers,cpp_pointers_modify.asp,2303
+C++ Memory Management,cpp_memory_management.asp,3429
+Memory Management,cpp_memory_management.asp,3429
+new and delete,cpp_memory_management_new.asp,3651
+C++ Functions,cpp_functions.asp,3532
+C++ Function Parameters,cpp_function_param.asp,2788
+Parameters/Arguments,cpp_function_param.asp,2788
+Default Parameter,cpp_function_default.asp,2509
+Multiple Parameters,cpp_function_multiple.asp,2445
+Return Values,cpp_function_return.asp,2653
+Pass By Reference,cpp_function_reference.asp,2465
+Pass Arrays,cpp_function_array.asp,2698
+Pass Structures,cpp_function_structures.asp,2662
+Real-Life Example,cpp_function_reallife.asp,2317
+C++ Function Overloading,cpp_function_overloading.asp,2914
+C++ Scope,cpp_scope.asp,3915
+C++ Recursion,cpp_functions_recursion.asp,3533
+C++ Lambda,cpp_functions_lambda.asp,4120
+C++ OOP,cpp_oop.asp,3127
+C++ Classes/Objects,cpp_classes.asp,3354
+C++ Class Methods,cpp_class_methods.asp,2937
+C++ Constructors,cpp_constructors.asp,3266
+Constructors,cpp_constructors.asp,3266
+Constructor Overloading,cpp_constructors_overloading.asp,2584
+C++ Access Specifiers,cpp_access_specifiers.asp,3585
+C++ Encapsulation,cpp_encapsulation.asp,2783
+C++ Friend Functions,cpp_friend_function.asp,2505
+C++ Inheritance,cpp_inheritance.asp,2662
+Inheritance,cpp_inheritance.asp,2662
+Multilevel Inheritance,cpp_inheritance_multilevel.asp,2376
+Multiple Inheritance,cpp_inheritance_multiple.asp,2277
+Access Specifiers,cpp_inheritance_access.asp,2540
+C++ Polymorphism,cpp_polymorphism.asp,3103
+Polymorphism,cpp_polymorphism.asp,3103
+Virtual Functions,cpp_virtual_functions.asp,3087
+C++ Templates,cpp_templates.asp,3039
+C++ Files,cpp_files.asp,3000
+C++ Date,cpp_date.asp,6544
+C++ Errors,cpp_errors.asp,2907
+C++ Debugging,cpp_debugging.asp,3342
+C++ Exceptions,cpp_exceptions.asp,3577
+C++ Input Validation,cpp_input_validation.asp,2792
+C++ Data Structures & STL,cpp_data_structures.asp,3708
+C++ Vectors,cpp_vectors.asp,5025
+C++ List,cpp_list.asp,3932
+C++ Stacks,cpp_stacks.asp,4025
+C++ Queues,cpp_queues.asp,4125
+C++ Deque,cpp_deque.asp,4381
+C++ Sets,cpp_sets.asp,3989
+C++ Maps,cpp_maps.asp,4246
+C++ Iterators,cpp_iterators.asp,5524
+C++ Algorithms,cpp_algorithms.asp,4041
+C++ Namespaces,cpp_namespaces.asp,3501
+C++ Projects,cpp_projects.asp,3139
+C++ Add Two Numbers,cpp_howto_add_two_numbers.asp,2340
+C++ Random Numbers,cpp_howto_random_number.asp,2724
+C++ Reference,cpp_ref_reference.asp,2305
+C++ Keywords,cpp_ref_keywords.asp,2255
+C++ <iostream>,cpp_ref_iostream.asp,2361
+C++ <fstream>,cpp_ref_fstream.asp,2391
+C++ <cmath>,cpp_ref_math.asp,2390
+C++ <string>,cpp_ref_string.asp,2386
+C++ <cstring>,cpp_ref_cstring.asp,2612
+C++ <ctime>,cpp_ref_ctime.asp,2277
+C++ <vector>,cpp_ref_vector.asp,2389
+C++ <algorithm>,cpp_ref_algorithm.asp,2420
+C++ Examples,cpp_examples.asp,2208
+C++ Real-Life Examples,cpp_real_life_examples.asp,4397
+C++ Compiler,cpp_compiler.asp,2577
+C++ Exercises,cpp_exercises.asp,2951
+C++ Quiz,cpp_quiz.asp,2675
+C++ Syllabus,cpp_syllabus.asp,4093
+C++ Study Plan,cpp_study_plan.asp,4358
+C++ Certificate,cpp_exam.asp,4612

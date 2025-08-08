@@ -1,0 +1,7 @@
+Title,Path,Score
+AI Prompt Home,index.php,3046
+AI Prompt Intro,gen_ai_prompt_intro.php,3068
+AI text-to-text Intro,gen_ai_prompt_text-to-text_intro.php,2790
+AI ChatGPT-3.5,gen_ai_chatgpt-3-5.php,2814
+AI ChatGPT-4,gen_ai_chatgpt-4.php,2801
+AI Bard,gen_ai_bard.php,2630

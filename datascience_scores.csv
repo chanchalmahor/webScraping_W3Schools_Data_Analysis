@@ -1,0 +1,27 @@
+Title,Path,Score
+DS HOME,default.asp,2830
+DS Introduction,ds_introduction.asp,3245
+DS What is Data,ds_data.asp,2886
+DS Database Table,ds_database.asp,3123
+DS Python,ds_python.asp,2713
+DS DataFrame,ds_python_dataframe.asp,3181
+DS Functions,ds_functions.asp,2774
+DS Data Preparation,ds_analyze_data.asp,4154
+DS Linear Functions,ds_linear_functions.asp,3883
+DS Plotting Functions,ds_linear_functions_graphic.asp,3152
+DS Slope and Intercept,ds_linear_slope.asp,4959
+Stat Introduction,ds_stat_intro.asp,2682
+Stat Percentiles,ds_stat_percentiles.asp,2553
+Stat Standard Deviation,ds_stat_std.asp,3168
+Stat Variance,ds_stat_variance.asp,3140
+Stat Correlation,ds_stat_correlation.asp,3516
+Stat Correlation Matrix,ds_stat_correlation_matrix.asp,2985
+Stat Correlation vs Causality,ds_stat_correlation_causality.asp,3092
+DS Linear Regression,ds_linear_regression.asp,3277
+DS Regression Table,ds_linear_regression_table.asp,2413
+DS Regression Info,ds_linear_regression_info.asp,2185
+DS Regression Coefficients,ds_linear_regression_coeff.asp,2446
+DS Regression P-Value,ds_linear_regression_pvalue.asp,4137
+DS Regression R-Squared,ds_linear_regression_rsquared.asp,2892
+DS Linear Regression Case,ds_linear_regression_case.asp,3416
+DS Certificate,ds_exam.asp,4607

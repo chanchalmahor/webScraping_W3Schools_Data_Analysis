@@ -1,0 +1,51 @@
+Title,Path,Score
+NumPy HOME,default.asp,2838
+NumPy Intro,numpy_intro.asp,3607
+NumPy Getting Started,numpy_getting_started.asp,2836
+NumPy Creating Arrays,numpy_creating_arrays.asp,4204
+NumPy Array Indexing,numpy_array_indexing.asp,3782
+NumPy Array Slicing,numpy_array_slicing.asp,3287
+NumPy Data Types,numpy_data_types.asp,3743
+NumPy Copy vs View,numpy_copy_vs_view.asp,3417
+NumPy Array Shape,numpy_array_shape.asp,2869
+NumPy Array Reshape,numpy_array_reshape.asp,3838
+NumPy Array Iterating,numpy_array_iterating.asp,4175
+NumPy Array Join,numpy_array_join.asp,3122
+NumPy Array Split,numpy_array_split.asp,3905
+NumPy Array Search,numpy_array_search.asp,3756
+NumPy Array Sort,numpy_array_sort.asp,2758
+NumPy Array Filter,numpy_array_filter.asp,3444
+Random Intro,numpy_random.asp,4251
+Data Distribution,numpy_random_distribution.asp,3559
+Random Permutation,numpy_random_permutation.asp,2713
+Seaborn Module,numpy_random_seaborn.asp,2757
+Normal Distribution,numpy_random_normal.asp,2920
+Binomial Distribution,numpy_random_binomial.asp,2983
+Poisson Distribution,numpy_random_poisson.asp,3031
+Uniform Distribution,numpy_random_uniform.asp,2463
+Logistic Distribution,numpy_random_logistic.asp,2870
+Multinomial Distribution,numpy_random_multinomial.asp,2913
+Exponential Distribution,numpy_random_exponential.asp,2647
+Chi Square Distribution,numpy_random_chisquare.asp,2424
+Rayleigh Distribution,numpy_random_rayleigh.asp,2552
+Pareto Distribution,numpy_random_pareto.asp,2429
+Zipf Distribution,numpy_random_zipf.asp,2689
+ufunc Intro,numpy_ufunc.asp,3174
+ufunc Create Function,numpy_ufunc_create_function.asp,3078
+ufunc Simple Arithmetic,numpy_ufunc_simple_arithmetic.asp,5291
+ufunc Rounding Decimals,numpy_ufunc_rounding_decimals.asp,2837
+ufunc Logs,numpy_ufunc_logs.asp,3044
+ufunc Summations,numpy_ufunc_summations.asp,2829
+ufunc Products,numpy_ufunc_products.asp,2838
+ufunc Differences,numpy_ufunc_differences.asp,2695
+ufunc Finding LCM,numpy_ufunc_lcm.asp,2875
+ufunc Finding GCD,numpy_ufunc_gcd.asp,2822
+ufunc Trigonometric,numpy_ufunc_trigonometric.asp,3232
+ufunc Hyperbolic,numpy_ufunc_hyperbolic.asp,2710
+ufunc Set Operations,numpy_ufunc_set_operations.asp,3592
+NumPy Editor,numpy_compiler.asp,4238
+NumPy Quiz,numpy_quiz.asp,2679
+NumPy Exercises,numpy_exercises.asp,2899
+NumPy Syllabus,numpy_syllabus.asp,4526
+NumPy Study Plan,numpy_study_plan.asp,4366
+NumPy Certificate,numpy_exam.asp,4606

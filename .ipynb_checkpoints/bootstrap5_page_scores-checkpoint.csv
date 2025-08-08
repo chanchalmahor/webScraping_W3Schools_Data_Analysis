@@ -1,0 +1,59 @@
+Title,Path,Score
+BS5 HOME,index.php,3625
+BS5 Get Started,bootstrap_get_started.php,5037
+BS5 Containers,bootstrap_containers.php,3606
+BS5 Grid Basic,bootstrap_grid_basic.php,4234
+BS5 Typography,bootstrap_typography.php,3628
+BS5 Colors,bootstrap_colors.php,3567
+Text Colors,bootstrap_colors.php,3567
+Background Colors,bootstrap_colors_bg.php,2850
+BS5 Tables,bootstrap_tables.php,3444
+BS5 Images,bootstrap_images.php,3040
+BS5 Jumbotron,bootstrap_jumbotron.php,2717
+BS5 Alerts,bootstrap_alerts.php,2839
+BS5 Buttons,bootstrap_buttons.php,3539
+BS5 Button Groups,bootstrap_button_groups.php,2828
+BS5 Badges,bootstrap_badges.php,2768
+BS5 Progress Bars,bootstrap_progressbars.php,2895
+BS5 Spinners,bootstrap_spinners.php,2510
+BS5 Pagination,bootstrap_pagination.php,2914
+BS5 List Groups,bootstrap_list_groups.php,3428
+BS5 Cards,bootstrap_cards.php,3778
+BS5 Dropdowns,bootstrap_dropdowns.php,3574
+BS5 Collapse,bootstrap_collapse.php,3098
+BS5 Navs,bootstrap_navs.php,3967
+BS5 Navbar,bootstrap_navbar.php,4882
+BS5 Carousel,bootstrap_carousel.php,2585
+BS5 Modal,bootstrap_modal.php,3323
+BS5 Tooltip,bootstrap_tooltip.php,2759
+BS5 Popover,bootstrap_popover.php,3564
+BS5 Toast,bootstrap_toast.php,2849
+BS5 Scrollspy,bootstrap_scrollspy.php,3227
+BS5 Offcanvas,bootstrap_offcanvas.php,3592
+BS5 Utilities,bootstrap_utilities.php,5792
+BS5 Dark Mode,bootstrap_dark_mode.php,2648
+BS5 Flex,bootstrap_flex.php,5565
+BS5 Forms,bootstrap_forms.php,3069
+BS5 Select Menus,bootstrap_form_select.php,2594
+BS5 Checks and Radios,bootstrap_form_check_radio.php,2841
+BS5 Range,bootstrap_form_range.php,2484
+BS5 Input Groups,bootstrap_form_input_group.php,2693
+BS5 Floating Labels,bootstrap_form_floating_labels.php,2783
+BS5 Form Validation,bootstrap_form_validation.php,2780
+BS5 Grid System,bootstrap_grid_system.php,3577
+BS5 Stacked/Horizontal,bootstrap_grid_stacked_to_hor.php,3307
+BS5 Grid XSmall,bootstrap_grid_xsmall.php,3036
+BS5 Grid Small,bootstrap_grid_small.php,3315
+BS5 Grid Medium,bootstrap_grid_medium.php,3713
+BS5 Grid Large,bootstrap_grid_large.php,3781
+BS5 Grid XLarge,bootstrap_grid_xlarge.php,3567
+BS5 Grid XXL,bootstrap_grid_xxl.php,3130
+BS5 Grid Examples,bootstrap_grid_examples.php,3822
+BS5 Basic Template,bootstrap_templates.php,2475
+BS5 Editor,bootstrap_editor.php,3935
+BS5 Exercises,bootstrap_exercises.php,2706
+BS5 Quiz,bootstrap_quiz.php,2671
+BS5 Syllabus,bootstrap_syllabus.php,4559
+BS5 Study Plan,bootstrap_study_plan.php,4444
+BS5 Interview Prep,bootstrap_interview_prep.php,5013
+BS5 Certificate,bootstrap_exam.php,4606

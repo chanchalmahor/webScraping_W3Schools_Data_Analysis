@@ -1,0 +1,67 @@
+Title,Path,Score
+Django Home,index.php,3314
+Django Intro,django_intro.php,4687
+Django Get Started,django_getstarted.php,3238
+Create Virtual Environment,django_create_virtual_environment.php,3025
+Install Django,django_install_django.php,3218
+Django Create Project,django_create_project.php,3210
+Django Create App,django_create_app.php,3207
+Django Views,django_views.php,2952
+Django URLs,django_urls.php,3032
+Django Templates,django_templates.php,3174
+Django Models,django_models.php,4279
+Django Insert Data,django_insert_data.php,3110
+Django Update Data,django_update_data.php,2589
+Django Delete Data,django_delete_data.php,2612
+Django Update Model,django_update_model.php,3716
+Prep Template and View,django_prepare_template.php,3202
+Add Link to Details,django_add_link_details.php,3138
+Add Master Template,django_master_template.php,3308
+Add Main Index Page,django_add_main.php,3180
+Django 404 Template,django_404.php,4028
+Add Test View,django_test_view.php,3350
+Django Admin,django_admin.php,2995
+Create User,django_admin_create_user.php,3124
+Include Models,django_admin_include_members.php,3141
+Set List Display,django_admin_set_list_display.php,3169
+Update Members,django_admin_update_members.php,2636
+Add Members,django_admin_add_members.php,2411
+Delete Members,django_admin_delete_members.php,2415
+Django Variables,django_template_variables.php,3357
+Django Tags,django_template_tags.php,2751
+Django If Else,django_tags_if.php,3904
+Django For Loop,django_tags_for.php,3460
+Django Comment,django_tags_comment.php,2740
+Django Include,django_tags_include.php,2587
+QuerySet Introduction,django_queryset.php,2998
+QuerySet Get,django_queryset_get.php,2727
+QuerySet Filter,django_queryset_filter.php,3884
+QuerySet Order By,django_queryset_orderby.php,2840
+Add Static Files,django_add_static_files.php,4363
+Install WhiteNoise,django_static_whitenoise.php,2981
+Collect Static Files,django_collect_static_files.php,3822
+Add Global Static Files,django_add_global_static_files.php,4358
+Add Styles to the Project,django_add_css_file_project.php,5106
+PostgreSQL Intro,django_db_postgresql_intro.php,3241
+Create AWS Account,django_db_create_aws_account.php,3245
+Create Database in RDS,django_db_create_rds.php,2946
+Connect to Database,django_db_connect.php,3708
+Add Members,django_db_add_members.php,3452
+Elastic Beanstalk (EB),django_deploy_provider.php,3525
+Create requirements.txt,django_deploy_requirements.php,3144
+Create django.config,django_deploy_config.php,2797
+Create .zip File,django_deploy_zip.php,2613
+Deploy with EB,django_deploy_eb.php,3111
+Update Project,django_deploy_update.php,3209
+Add Slug Field,django_slug_field.php,4841
+Add Bootstrap 5,django_add_bootstrap5.php,3948
+Template Tag Reference,django_ref_template_tags.php,2219
+Filter Reference,django_ref_filter.php,2221
+Field lookups Reference,django_ref_field_lookups.php,2228
+Django Compiler,django_compiler.php,4159
+Django Exercises,django_exercises.php,2940
+Django Quiz,django_quiz.php,2639
+Django Syllabus,django_syllabus.php,4430
+Django Study Plan,django_study_plan.php,4386
+Django Server,django_server.php,3884
+Django Certificate,django_exam.php,4613

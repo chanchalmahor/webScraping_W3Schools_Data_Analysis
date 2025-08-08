@@ -1,0 +1,32 @@
+Title,Path,Score
+Kotlin HOME,index.php,3137
+Kotlin Intro,kotlin_intro.php,2602
+Kotlin Get Started,kotlin_getstarted.php,4243
+Kotlin Syntax,kotlin_syntax.php,3372
+Kotlin Output,kotlin_output.php,2636
+Kotlin Comments,kotlin_comments.php,2782
+Kotlin Variables,kotlin_variables.php,4257
+Kotlin Data Types,kotlin_data_types.php,5423
+Kotlin Operators,kotlin_operators.php,3273
+Kotlin Strings,kotlin_strings.php,4454
+Kotlin Booleans,kotlin_booleans.php,3089
+Kotlin If...Else,kotlin_conditions.php,4116
+Kotlin When,kotlin_when.php,2480
+Kotlin While Loop,kotlin_while_loop.php,3141
+Kotlin Break/Continue,kotlin_break.php,2461
+Kotlin Arrays,kotlin_arrays.php,3135
+Kotlin For Loop,kotlin_for_loop.php,2828
+Kotlin Ranges,kotlin_ranges.php,2606
+Kotlin Functions,kotlin_functions.php,4504
+Kotlin OOP,kotlin_oop.php,3204
+Kotlin Classes/Objects,kotlin_classes.php,3107
+Kotlin Constructors,kotlin_constructors.php,2790
+Kotlin Class Functions,kotlin_class_functions.php,2653
+Kotlin Inheritance,kotlin_inheritance.php,2813
+Kotlin Examples,kotlin_examples.php,2198
+Kotlin Compiler,kotlin_compiler.php,2583
+Kotlin Exercises,kotlin_exercises.php,2639
+Kotlin Quiz,kotlin_quiz.php,2647
+Kotlin Syllabus,kotlin_syllabus.php,4100
+Kotlin Study Plan,kotlin_study_plan.php,4356
+Kotlin Certificate,kotlin_exam.php,4609

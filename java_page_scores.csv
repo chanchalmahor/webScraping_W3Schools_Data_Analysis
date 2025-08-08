@@ -1,0 +1,389 @@
+Title,Path,Score
+Java HOME,default.asp,3536
+Java Intro,java_intro.asp,2505
+Java Get Started,java_getstarted.asp,4019
+Java Syntax,java_syntax.asp,3884
+Java Output,java_output.asp,2903
+Print Text,java_output.asp,2903
+Print Numbers,java_output_numbers.asp,2433
+Java Comments,java_comments.asp,2925
+Java Variables,java_variables.asp,3286
+Variables,java_variables.asp,3286
+Print Variables,java_variables_print.asp,2571
+Multiple Variables,java_variables_multiple.asp,2419
+Identifiers,java_variables_identifiers.asp,2543
+Real-Life Examples,java_variables_reallife.asp,2646
+Java Data Types,java_data_types.asp,2468
+Data Types,java_data_types.asp,2468
+Numbers,java_data_types_numbers.asp,4174
+Booleans,java_data_types_boolean.asp,2512
+Characters,java_data_types_characters.asp,3053
+Real-Life Example,java_data_types_reallife.asp,2325
+Non-primitive Types,java_data_types_non-prim.asp,2452
+Java Type Casting,java_type_casting.asp,2818
+Java Operators,java_operators.asp,3539
+Java Strings,java_strings.asp,3084
+Strings,java_strings.asp,3084
+Concatenation,java_strings_concat.asp,2475
+Numbers and Strings,java_strings_numbers.asp,2546
+Special Characters,java_strings_specchars.asp,2715
+Java Math,java_math.asp,2946
+Java Booleans,java_booleans.asp,3700
+Java If...Else,java_conditions.asp,2994
+if,java_conditions.asp,2994
+else,java_conditions_else.asp,2528
+else if,java_conditions_elseif.asp,2609
+Short Hand If...Else,java_conditions_shorthand.asp,2506
+Real-Life Examples,java_conditions_reallife.asp,2522
+Java Switch,java_switch.asp,3008
+Java While Loop,java_while_loop.asp,2973
+While Loop,java_while_loop.asp,2973
+Do/While Loop,java_while_loop_do.asp,3398
+Real-Life Examples,java_while_loop_reallife.asp,2605
+Java For Loop,java_for_loop.asp,2785
+For Loop,java_for_loop.asp,2785
+Nested Loops,java_for_loop_nested.asp,2567
+For-Each Loop,java_foreach_loop.asp,2530
+Real-Life Examples,java_for_loop_reallife.asp,2525
+Java Break/Continue,java_break.asp,2717
+Java Arrays,java_arrays.asp,2993
+Arrays,java_arrays.asp,2993
+Loop Through an Array,java_arrays_loop.asp,2890
+Real-Life Examples,java_arrays_reallife.asp,2433
+Multidimensional Arrays,java_arrays_multi.asp,3143
+Java Methods,java_methods.asp,3140
+Java Method Parameters,java_methods_param.asp,3113
+Parameters,java_methods_param.asp,3113
+Return Values,java_methods_return.asp,2672
+Java Method Overloading,java_methods_overloading.asp,2688
+Java Scope,java_scope.asp,2878
+Java Recursion,java_recursion.asp,4120
+Java OOP,java_oop.asp,3211
+Java Classes/Objects,java_classes.asp,3740
+Java Class Attributes,java_class_attributes.asp,3641
+Java Class Methods,java_class_methods.asp,4584
+Java Constructors,java_constructors.asp,3167
+Java this Keyword,java_this.asp,3185
+Java Modifiers,java_modifiers.asp,3134
+Java Encapsulation,java_encapsulation.asp,3258
+Java Packages / API,java_packages.asp,4727
+Java Inheritance,java_inheritance.asp,3099
+Java Polymorphism,java_polymorphism.asp,3092
+Java super Keyword,java_super.asp,3039
+Java Inner Classes,java_inner_classes.asp,3135
+Java Abstraction,java_abstract.asp,3099
+Java Interface,java_interface.asp,3064
+Java Enums,java_enums.asp,3291
+Java User Input,java_user_input.asp,3086
+Java Date,java_date.asp,3326
+Java Errors,java_errors.asp,3516
+Java Debugging,java_debugging.asp,3604
+Java Exceptions,java_try_catch.asp,3888
+Java Files,java_files.asp,2734
+Java Create/Write Files,java_files_create.asp,3131
+Java Read Files,java_files_read.asp,2907
+Java Delete Files,java_files_delete.asp,2333
+Java Data Structures,java_data_structures.asp,3457
+Java Collections,java_collections.asp,3468
+Java List,java_list.asp,2691
+Java ArrayList,java_arraylist.asp,4834
+Java LinkedList,java_linkedlist.asp,3627
+Java List Sorting,java_sort_list.asp,2917
+Java Set,java_set.asp,2569
+Java HashSet,java_hashset.asp,3642
+Java TreeSet,java_treeset.asp,3394
+Java LinkedHashSet,java_linkedhashset.asp,3305
+Java Map,java_map.asp,2651
+Java HashMap,java_hashmap.asp,4230
+Java TreeMap,java_treemap.asp,3412
+Java LinkedHashMap,java_linkedhashmap.asp,3484
+Java Iterator,java_iterator.asp,3013
+Java Wrapper Classes,java_wrapper_classes.asp,3360
+Java Generics,java_generics.asp,3248
+Java Annotations,java_annotations.asp,3952
+Java RegEx,java_regex.asp,3729
+Java Threads,java_threads.asp,3975
+Java Lambda,java_lambda.asp,3778
+Java Advanced Sorting,java_advanced_sorting.asp,4760
+Add Two Numbers,java_howto_add_two_numbers.asp,2273
+Count Words,java_howto_count_words.asp,2310
+Reverse a String,java_howto_reverse_string.asp,2303
+Sum of Array Elements,java_howto_sum_of_array_elements.asp,2220
+Convert String to Array,java_howto_string_to_array.asp,2460
+Sort an Array,java_howto_sort_an_array.asp,2326
+Find Array Average,java_howto_calculate_avg_array.asp,2290
+Find Smallest Element,java_howto_find_smallest_array_el.asp,2291
+ArrayList Loop,java_howto_loop_through_arraylist.asp,2294
+HashMap Loop,java_howto_loop_through_hashmap.asp,2444
+Loop Through an Enum,java_howto_loop_through_enum.asp,2368
+Area of Rectangle,java_howto_area_of_rectangle.asp,2284
+Even or Odd Number,java_howto_even_or_odd.asp,2289
+Positive or Negative,java_howto_pos_or_neg.asp,2249
+Square Root,java_howto_find_square_root.asp,2313
+Random Number,java_howto_random_number.asp,2563
+Java Reference,java_ref_reference.asp,2297
+Java Keywords,java_ref_keywords.asp,2437
+assert,ref_keyword_assert.asp,2796
+abstract,ref_keyword_abstract.asp,2768
+boolean,ref_keyword_boolean.asp,2578
+break,ref_keyword_break.asp,2655
+byte,ref_keyword_byte.asp,2372
+case,ref_keyword_case.asp,2386
+catch,ref_keyword_catch.asp,2555
+char,ref_keyword_char.asp,2433
+class,ref_keyword_class.asp,2744
+continue,ref_keyword_continue.asp,2715
+default,ref_keyword_default.asp,2630
+do,ref_keyword_do.asp,2898
+double,ref_keyword_double.asp,2434
+else,ref_keyword_else.asp,2631
+enum,ref_keyword_enum.asp,3087
+exports,ref_keyword_exports.asp,2583
+extends,ref_keyword_extends.asp,2671
+final,ref_keyword_final.asp,2724
+finally,ref_keyword_finally.asp,2486
+float,ref_keyword_float.asp,2434
+for,ref_keyword_for.asp,2597
+if,ref_keyword_if.asp,2779
+implements,ref_keyword_implements.asp,3457
+import,ref_keyword_import.asp,2394
+instanceof,ref_keyword_instanceof.asp,2549
+int,ref_keyword_int.asp,2385
+interface,ref_keyword_interface.asp,3403
+long,ref_keyword_long.asp,2451
+module,ref_keyword_module.asp,2509
+native,ref_keyword_native.asp,2576
+new,ref_keyword_new.asp,2389
+package,ref_keyword_package.asp,2324
+private,ref_keyword_private.asp,2465
+protected,ref_keyword_protected.asp,2506
+public,ref_keyword_public.asp,2484
+return,ref_keyword_return.asp,2552
+requires,ref_keyword_requires.asp,2843
+short,ref_keyword_short.asp,2377
+static,ref_keyword_static.asp,2526
+super,ref_keyword_super.asp,2817
+switch,ref_keyword_switch.asp,2465
+synchronized,ref_keyword_synchronized.asp,2828
+this,ref_keyword_this.asp,2834
+throw,ref_keyword_throw.asp,2780
+throws,ref_keyword_throws.asp,2657
+transient,ref_keyword_transient.asp,2458
+try,ref_keyword_try.asp,2644
+var,ref_keyword_var.asp,2533
+void,ref_keyword_void.asp,2575
+volatile,ref_keyword_volatile.asp,2750
+while,ref_keyword_while.asp,2807
+Java String Methods,java_ref_string.asp,2287
+charAt(),ref_string_charat.asp,2420
+codePointAt(),ref_string_codepointat.asp,2494
+codePointBefore(),ref_string_codepointbefore.asp,2588
+codePointCount(),ref_string_codepointcount.asp,2523
+compareTo(),ref_string_compareto.asp,2874
+compareToIgnoreCase(),ref_string_comparetoignorecase.asp,2801
+concat(),ref_string_concat.asp,2329
+contains(),ref_string_contains.asp,2506
+contentEquals(),ref_string_contentequals.asp,2694
+copyValueOf(),ref_string_copyvalueof.asp,2450
+endsWith(),ref_string_endswith.asp,2459
+equals(),ref_string_equals.asp,2443
+equalsIgnoreCase(),ref_string_equalsignorecase.asp,2571
+format(),ref_string_format.asp,3431
+getBytes(),ref_string_getbytes.asp,2513
+getChars(),ref_string_getchars.asp,2330
+hashCode(),ref_string_hashcode.asp,2483
+indexOf(),ref_string_indexof.asp,2622
+isEmpty(),ref_string_isempty.asp,2409
+join(),ref_string_join.asp,2356
+lastIndexOf(),ref_string_lastindexof.asp,2612
+length(),ref_string_length.asp,2374
+matches(),ref_string_matches.asp,2383
+offsetByCodePoints(),ref_string_offsetbycodepoints.asp,2561
+regionMatches(),ref_string_regionmatches.asp,2378
+replace(),ref_string_replace.asp,2440
+replaceAll(),ref_string_replaceall.asp,2852
+replaceFirst(),ref_string_replacefirst.asp,2877
+split(),ref_string_split.asp,2671
+startsWith(),ref_string_startswith.asp,2461
+subSequence(),ref_string_subsequence.asp,2356
+substring(),ref_string_substring.asp,2425
+toCharArray(),ref_string_tochararray.asp,2342
+toLowerCase(),ref_string_tolowercase.asp,2416
+toString(),ref_string_tostring.asp,2474
+toUpperCase(),ref_string_touppercase.asp,2416
+trim(),ref_string_trim.asp,2392
+valueOf(),ref_string_valueof.asp,2378
+Java Math Methods,java_ref_math.asp,2394
+abs(),ref_math_abs.asp,2368
+acos(),ref_math_acos.asp,2362
+addExact(),ref_math_addexact.asp,2419
+asin(),ref_math_asin.asp,2363
+atan(),ref_math_atan.asp,2433
+atan2(),ref_math_atan2.asp,2724
+cbrt(),ref_math_cbrt.asp,2316
+ceil(),ref_math_ceil.asp,2490
+copySign(),ref_math_copysign.asp,2392
+cos(),ref_math_cos.asp,2414
+cosh(),ref_math_cosh.asp,2413
+decrementExact(),ref_math_decrementexact.asp,2435
+exp(),ref_math_exp.asp,2464
+expm1(),ref_math_expm1.asp,2457
+floor(),ref_math_floor.asp,2758
+floorDiv(),ref_math_floordiv.asp,2471
+floorMod(),ref_math_floormod.asp,2403
+getExponent(),ref_math_getexponent.asp,2808
+hypot(),ref_math_hypot.asp,2639
+IEEEremainder(),ref_math_ieeeremainder.asp,2491
+incrementExact(),ref_math_incrementexact.asp,2434
+log(),ref_math_log.asp,2470
+log10(),ref_math_log10.asp,2334
+log1p(),ref_math_log1p.asp,2500
+max(),ref_math_max.asp,2445
+min(),ref_math_min.asp,2444
+multiplyExact(),ref_math_multiplyexact.asp,2459
+negateExact(),ref_math_negateexact.asp,2632
+nextAfter(),ref_math_nextafter.asp,2797
+nextDown(),ref_math_nextdown.asp,2621
+nextUp(),ref_math_nextup.asp,2621
+pow(),ref_math_pow.asp,2330
+random(),ref_math_random.asp,2363
+rint(),ref_math_rint.asp,2511
+round(),ref_math_round.asp,2339
+scalb(),ref_math_scalb.asp,2367
+signum(),ref_math_signum.asp,2458
+sin(),ref_math_sin.asp,2410
+sinh(),ref_math_sinh.asp,2407
+sqrt(),ref_math_sqrt.asp,2320
+subtractExact(),ref_math_subtractexact.asp,2472
+tan(),ref_math_tan.asp,2416
+tanh(),ref_math_tanh.asp,2411
+toDegrees(),ref_math_todegrees.asp,2404
+toIntExact(),ref_math_tointexact.asp,2412
+toRadians(),ref_math_toradians.asp,2404
+ulp(),ref_math_ulp.asp,2796
+Java Output Methods,java_ref_output.asp,2317
+print(),ref_output_print.asp,2417
+printf(),ref_output_printf.asp,3434
+println(),ref_output_println.asp,2473
+Java Arrays Methods,java_ref_arrays.asp,2466
+compare(),ref_arrays_compare.asp,2323
+equals(),ref_arrays_equals.asp,2421
+sort(),ref_arrays_sort.asp,2562
+fill(),ref_arrays_fill.asp,2537
+length,ref_arrays_length.asp,2502
+Java ArrayList Methods,java_ref_arraylist.asp,2427
+add(),ref_arraylist_add.asp,2696
+addAll(),ref_arraylist_addall.asp,2734
+clear(),ref_arraylist_clear.asp,2342
+clone(),ref_arraylist_clone.asp,2653
+contains,ref_arraylist_contains.asp,2384
+ensureCapacity(),ref_arraylist_ensurecapacity.asp,2912
+forEach(),ref_arraylist_foreach.asp,2648
+get(),ref_arraylist_get.asp,2425
+indexOf(),ref_arraylist_indexof.asp,2456
+isEmpty(),ref_arraylist_isempty.asp,2368
+iterator(),ref_arraylist_iterator.asp,2445
+lastIndexOf(),ref_arraylist_lastindexof.asp,2474
+listIterator(),ref_arraylist_listiterator.asp,2560
+remove(),ref_arraylist_remove.asp,2947
+removeAll(),ref_arraylist_removeall.asp,2444
+removeIf(),ref_arraylist_removeif.asp,2615
+replaceAll(),ref_arraylist_replaceall.asp,2622
+retainAll(),ref_arraylist_retainall.asp,2439
+set(),ref_arraylist_set.asp,2471
+size(),ref_arraylist_size.asp,2360
+sort(),ref_arraylist_sort.asp,2871
+spliterator(),ref_arraylist_spliterator.asp,2849
+subList(),ref_arraylist_sublist.asp,2661
+toArray(),ref_arraylist_toarray.asp,2839
+trimToSize(),ref_arraylist_trimtosize.asp,3025
+Java LinkedList Methods,java_ref_linkedlist.asp,2453
+add(),ref_linkedlist_add.asp,2698
+addAll(),ref_linkedlist_addall.asp,2736
+clear(),ref_linkedlist_clear.asp,2344
+clone(),ref_linkedlist_clone.asp,2657
+contains,ref_linkedlist_contains.asp,2386
+forEach(),ref_linkedlist_foreach.asp,2651
+get(),ref_linkedlist_get.asp,2427
+getFirst(),ref_linkedlist_getfirst.asp,2469
+getLast(),ref_linkedlist_getlast.asp,2468
+indexOf(),ref_linkedlist_indexof.asp,2458
+isEmpty(),ref_linkedlist_isempty.asp,2370
+iterator(),ref_linkedlist_iterator.asp,2447
+lastIndexOf(),ref_linkedlist_lastindexof.asp,2476
+listIterator(),ref_linkedlist_listiterator.asp,2562
+remove(),ref_linkedlist_remove.asp,2949
+removeAll(),ref_linkedlist_removeall.asp,2446
+removeFirst(),ref_linkedlist_removefirst.asp,2482
+removeIf(),ref_linkedlist_removeif.asp,2617
+removeLast(),ref_linkedlist_removelast.asp,2481
+replaceAll(),ref_linkedlist_replaceall.asp,2624
+retainAll(),ref_linkedlist_retainall.asp,2441
+set(),ref_linkedlist_set.asp,2473
+size(),ref_linkedlist_size.asp,2362
+sort(),ref_linkedlist_sort.asp,2873
+spliterator(),ref_linkedlist_spliterator.asp,2851
+subList(),ref_linkedlist_sublist.asp,2663
+toArray(),ref_linkedlist_toarray.asp,2842
+Java HashMap Methods,java_ref_hashmap.asp,2462
+clear(),ref_hashmap_clear.asp,2325
+clone(),ref_hashmap_clone.asp,2632
+compute(),ref_hashmap_compute.asp,2671
+computeIfAbsent(),ref_hashmap_computeifabsent.asp,2746
+computeIfPresent(),ref_hashmap_computeifpresent.asp,2742
+containsKey(),ref_hashmap_containskey.asp,2385
+containsValue(),ref_hashmap_containsvalue.asp,2391
+entrySet(),ref_hashmap_entryset.asp,2586
+forEach(),ref_hashmap_foreach.asp,2562
+get(),ref_hashmap_get.asp,2417
+getOrDefault(),ref_hashmap_getordefault.asp,2544
+isEmpty(),ref_hashmap_isempty.asp,2346
+keySet(),ref_hashmap_keyset.asp,2563
+merge(),ref_hashmap_merge.asp,2743
+put(),ref_hashmap_put.asp,2470
+putAll(),ref_hashmap_putall.asp,2532
+putIfAbsent(),ref_hashmap_putifabsent.asp,2485
+remove(),ref_hashmap_remove.asp,2516
+replace(),ref_hashmap_replace.asp,2511
+replaceAll(),ref_hashmap_replaceall.asp,2617
+size(),ref_hashmap_size.asp,2325
+values(),ref_hashmap_values.asp,2519
+Java Scanner Methods,java_ref_scanner.asp,2333
+close(),ref_scanner_close.asp,2641
+delimiter(),ref_scanner_delimiter.asp,2688
+findInLine(),ref_scanner_findinline.asp,2639
+findWithinHorizon(),ref_scanner_findwithinhorizon.asp,2781
+hasNext(),ref_scanner_hasnext.asp,2780
+hasNextBoolean(),ref_scanner_hasnextboolean.asp,2761
+hasNextByte(),ref_scanner_hasnextbyte.asp,2980
+hasNextDouble(),ref_scanner_hasnextdouble.asp,2841
+hasNextFloat(),ref_scanner_hasnextfloat.asp,2840
+hasNextInt(),ref_scanner_hasnextint.asp,3230
+hasNextLine(),ref_scanner_hasnextline.asp,2490
+hasNextLong(),ref_scanner_hasnextlong.asp,3261
+hasNextShort(),ref_scanner_hasnextshort.asp,3226
+locale(),ref_scanner_locale.asp,2507
+next(),ref_scanner_next.asp,2777
+nextBoolean(),ref_scanner_nextboolean.asp,2759
+nextByte(),ref_scanner_nextbyte.asp,2969
+nextDouble(),ref_scanner_nextdouble.asp,2856
+nextFloat(),ref_scanner_nextfloat.asp,2854
+nextInt(),ref_scanner_nextint.asp,3219
+nextLine(),ref_scanner_nextline.asp,2459
+nextLong(),ref_scanner_nextlong.asp,3250
+nextShort(),ref_scanner_nextshort.asp,3215
+radix(),ref_scanner_radix.asp,2576
+reset(),ref_scanner_reset.asp,2441
+useDelimiter(),ref_scanner_usedelimiter.asp,2765
+useLocale(),ref_scanner_uselocale.asp,3067
+useRadix(),ref_scanner_useradix.asp,2498
+Java Iterator Methods,java_ref_iterators.asp,2391
+Java Errors & Exceptions,java_ref_errors.asp,2259
+Java Examples,java_examples.asp,2222
+Java Compiler,java_compiler.asp,4047
+Java Exercises,java_exercises.asp,2935
+Java Quiz,java_quiz.asp,2680
+Java Server,java_server.asp,3883
+Java Syllabus,java_syllabus.asp,4617
+Java Study Plan,java_study_plan.asp,4367
+Java Certificate,java_exam.asp,4612

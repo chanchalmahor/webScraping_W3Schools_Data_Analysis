@@ -1,0 +1,48 @@
+Title,Path,Score
+PostgreSQL Home,index.php,3069
+PostgreSQL Intro,postgresql_intro.php,2888
+PostgreSQL Install,postgresql_install.php,3323
+PostgreSQL Get Started,postgresql_getstarted.php,4251
+PostgreSQL pgAdmin 4,postgresql_pgadmin4.php,4134
+PostgreSQL CREATE TABLE,postgresql_create_table.php,3557
+PostgreSQL INSERT INTO,postgresql_insert_into.php,3168
+PostgreSQL Fetch Data,postgresql_fetch_data.php,2375
+PostgreSQL ADD COLUMN,postgresql_add_column.php,2935
+PostgreSQL UPDATE,postgresql_update.php,3042
+PostgreSQL ALTER COLUMN,postgresql_alter_column.php,3105
+PostgreSQL  DROP COLUMN,postgresql_drop_column.php,2715
+PostgreSQL DELETE,postgresql_delete.php,3352
+PostgreSQL DROP TABLE,postgresql_drop_table.php,2588
+Create Demo Database,postgresql_create_demodatabase.php,4157
+PostgreSQL Operators,postgresql_operators.php,5420
+PostgreSQL SELECT,postgresql_select.php,2375
+PostgreSQL SELECT DISTINCT,postgresql_select_distinct.php,2888
+PostgreSQL WHERE,postgresql_where.php,2803
+PostgreSQL ORDER BY,postgresql_orderby.php,2798
+PostgreSQL LIMIT,postgresql_limit.php,2633
+PostgreSQL MIN and MAX,postgresql_min_max.php,2592
+PostgreSQL COUNT,postgresql_count.php,2599
+PostgreSQL SUM,postgresql_sum.php,2401
+PostgreSQL AVG,postgresql_avg.php,2593
+PostgreSQL LIKE,postgresql_like.php,3297
+PostgreSQL IN,postgresql_in.php,2994
+PostgreSQL BETWEEN,postgresql_between.php,2832
+PostgreSQL AS,postgresql_as.php,2999
+PostgreSQL Joins,postgresql_joins.php,2866
+PostgreSQL INNER JOIN,postgresql_inner_join.php,2900
+PostgreSQL LEFT JOIN,postgresql_left_join.php,3016
+PostgreSQL RIGHT JOIN,postgresql_right_join.php,3023
+PostgreSQL FULL JOIN,postgresql_full_join.php,3089
+PostgreSQL CROSS JOIN,postgresql_cross_join.php,2849
+PostgreSQL UNION,postgresql_union.php,2644
+PostgreSQL GROUP BY,postgresql_groupby.php,2574
+PostgreSQL HAVING,postgresql_having.php,2599
+PostgreSQL EXISTS,postgresql_exists.php,2673
+PostgreSQL ANY,postgresql_any.php,2504
+PostgreSQL ALL,postgresql_all.php,2504
+PostgreSQL CASE,postgresql_case.php,2845
+PostgreSQL Exercises,postgresql_exercises.php,2952
+PostgreSQL Quiz,postgresql_quiz.php,2651
+PostgreSQL Syllabus,postgresql_syllabus.php,4574
+PostgreSQL Study Plan,postgresql_study_plan.php,4411
+PostgreSQL Certificate,postgresql_exam.php,4610

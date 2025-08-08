@@ -1,0 +1,29 @@
+Title,Path,Score
+Rust HOME,index.php,2704
+Rust Intro,rust_intro.php,2425
+Rust Get Started,rust_getstarted.php,3005
+Rust Syntax,rust_syntax.php,3161
+Rust Output,rust_output.php,3112
+Rust Comments,rust_comments.php,2847
+Rust Variables,rust_variables.php,2933
+Rust Data Types,rust_data_types.php,3383
+Rust Constants,rust_constants.php,2750
+Rust Operators,rust_operators.php,2507
+Rust Booleans,rust_booleans.php,3024
+Rust If..Else,rust_if_else.php,3360
+Rust Match,rust_match.php,2588
+Rust Loops,rust_loops.php,3114
+Rust While Loops,rust_loops_while.php,2861
+Rust For Loops,rust_loops_for.php,3426
+Rust Functions,rust_functions.php,3298
+Rust Scope,rust_scope.php,3486
+Rust Strings,rust_strings.php,3212
+Rust Ownership,rust_ownership.php,3116
+Rust Borrowing,rust_borrowing_references.php,2676
+Rust Data Structures,rust_data_structures.php,3206
+Rust Arrays,rust_arrays.php,4195
+Rust Vectors,rust_vectors.php,3777
+Rust Tuples,rust_tuples.php,2780
+Rust HashMap,rust_hashmap.php,2803
+Rust Structs,rust_structs.php,2854
+Rust Enums,rust_enums.php,2899

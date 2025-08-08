@@ -1,0 +1,78 @@
+Title,Path,Score
+C# HOME,index.php,3105
+C# Intro,cs_intro.php,2638
+C# Get Started,cs_getstarted.php,3825
+C# Syntax,cs_syntax.php,4120
+C# Output,cs_output.php,2842
+C# Comments,cs_comments.php,2918
+C# Variables,cs_variables.php,3232
+Variables,cs_variables.php,3232
+Constants,cs_variables_constants.php,2773
+Display Variables,cs_variables_display.php,2599
+Multiple Variables,cs_variables_multiple.php,2364
+Identifiers,cs_variables_identifiers.php,2536
+C# Data Types,cs_data_types.php,4719
+C# Type Casting,cs_type_casting.php,2891
+C# User Input,cs_user_input.php,3193
+C# Operators,cs_operators.php,2611
+Arithmetic,cs_operators.php,2611
+Assignment,cs_operators_assignment.php,2476
+Comparison,cs_operators_comparison.php,2654
+Logical,cs_operators_logical.php,2448
+C# Math,cs_math.php,2675
+C# Strings,cs_strings.php,2817
+Strings,cs_strings.php,2817
+Concatenation,cs_strings_concat.php,2750
+Interpolation,cs_strings_interpol.php,2555
+Access Strings,cs_strings_access.php,2905
+Special Characters,cs_strings_chars.php,2692
+C# Booleans,cs_booleans.php,3735
+C# If...Else,cs_conditions.php,2983
+if,cs_conditions.php,2983
+else,cs_conditions_else.php,2523
+else if,cs_conditions_elseif.php,2604
+Short hand if..else,cs_conditions_shorthand.php,2497
+C# Switch,cs_switch.php,2842
+C# While Loop,cs_while_loop.php,3166
+C# For Loop,cs_for_loop.php,3161
+For loop,cs_for_loop.php,3161
+Foreach loop,cs_foreach_loop.php,2508
+C# Break/Continue,cs_break.php,2715
+C# Arrays,cs_arrays.php,3456
+Arrays,cs_arrays.php,3456
+Loop through an array,cs_arrays_loop.php,2872
+Sort arrays,cs_arrays_sort.php,2495
+Multidimensional arrays,cs_arrays_multi.php,4116
+C# Methods,cs_methods.php,3158
+C# Method Parameters,cs_method_parameters.php,3060
+Parameters,cs_method_parameters.php,3060
+Default Parameter,cs_method_parameters_default.php,2519
+Return Values,cs_method_parameters_return.php,2665
+Named Arguments,cs_method_parameters_named_args.php,2318
+C# Method Overloading,cs_method_overloading.php,2684
+C# OOP,cs_oop.php,3207
+C# Classes/Objects,cs_classes.php,3479
+Classes and Objects,cs_classes.php,3479
+Multiple Objects,cs_classes_multi.php,2786
+C# Class Members,cs_class_members.php,4024
+C# Constructors,cs_constructors.php,3626
+C# Access Modifiers,cs_access_modifiers.php,3325
+C# Properties,cs_properties.php,3615
+C# Inheritance,cs_inheritance.php,2886
+C# Polymorphism,cs_polymorphism.php,3500
+C# Abstraction,cs_abstract.php,3135
+C# Interface,cs_interface.php,3443
+Interface,cs_interface.php,3443
+Multiple Interfaces,cs_interface_multi.php,2263
+C# Enums,cs_enums.php,3090
+C# Files,cs_files.php,2645
+C# Exceptions,cs_exceptions.php,3734
+Add Two Numbers,cs_howto_add_two_numbers.php,2237
+C# Examples,cs_examples.php,2201
+C# Compiler,cs_compiler.php,3989
+C# Exercises,cs_exercises.php,2946
+C# Quiz,cs_quiz.php,2665
+C# Server,cs_server.php,3878
+C# Syllabus,cs_syllabus.php,4601
+C# Study Plan,cs_study_plan.php,4314
+C# Certificate,cs_exam.php,4607

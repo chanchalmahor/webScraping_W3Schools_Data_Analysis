@@ -1,0 +1,56 @@
+Title,Path,Score
+Bash HOME,index.php,3376
+Bash Intro,bash_intro.php,3048
+Bash Get Started,bash_getstarted.php,2773
+Bash Commands,bash_commands.php,2400
+Bash List (ls),bash_ls.php,4333
+Bash Change Dir (cd),bash_cd.php,3304
+Bash Print Dir (pwd),bash_pwd.php,2827
+Bash Echo (echo),bash_echo.php,2943
+Bash Concatenate (cat),bash_cat.php,3170
+Bash Copy (cp),bash_cp.php,3002
+Bash Move (mv),bash_mv.php,2958
+Bash Remove (rm),bash_rm.php,2886
+Bash Timestamp (touch),bash_touch.php,2988
+Bash Make Dir (mkdir),bash_mkdir.php,2717
+Bash Manual (man),bash_man.php,2610
+Bash Alias,bash_alias.php,2762
+Bash Search Text (grep),bash_grep.php,2793
+Bash Pattern Scan (awk),bash_awk.php,3211
+Bash Stream Editor (sed),bash_sed.php,4058
+Bash Remove Section (cut),bash_cut.php,3034
+Bash Sort Lines (sort),bash_sort.php,3232
+Bash View End (tail),bash_tail.php,3143
+Bash View Start (head),bash_head.php,3112
+Bash Process Status (ps),bash_ps.php,3011
+Bash List Processes (top),bash_top.php,3013
+Bash Disk Space (df),bash_df.php,3817
+Bash Directory Usage (du),bash_du.php,3299
+Bash Memory Usage (free),bash_free.php,3520
+Bash Terminate (kill),bash_kill.php,3056
+Bash Uptime,bash_uptime.php,2806
+Bash Ping,bash_ping.php,3232
+Bash URL Transfer (curl),bash_curl.php,3220
+Bash Downloader (wget),bash_wget.php,3258
+Bash Remote Connect (ssh),bash_ssh.php,3239
+Bash Secure Copy (scp),bash_scp.php,3144
+Bash File Sync (rsync),bash_rsync.php,3386
+Bash Compress (zip),bash_zip.php,2749
+Bash Extract (unzip),bash_unzip.php,2691
+Bash TAR Archive,bash_tar.php,2804
+Bash Ownership,bash_permissions.php,3317
+Bash Modify (chmod),bash_chmod.php,2775
+Bash Ownership (chown),bash_chown.php,2783
+Bash Group (chgrp),bash_chgrp.php,2794
+Bash Syntax,bash_syntax.php,2900
+Bash Script,bash_script.php,2547
+Bash Variables,bash_variables.php,2945
+Bash Data Types,bash_data_types.php,3041
+Bash Operators,bash_operators.php,2340
+Bash If...Else,bash_conditions.php,3071
+Bash Loops,bash_loops.php,3313
+Bash Functions,bash_functions.php,2753
+Bash Arrays,bash_arrays.php,2748
+Bash Schedule (cron),bash_cron.php,3159
+Bash Exercises,bash_exercises.php,2950
+Bash Quiz,bash_quiz.php,2626

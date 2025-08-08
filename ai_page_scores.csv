@@ -1,0 +1,56 @@
+Title,Path,Score
+ML Intro,default.asp,4604
+ML and AI,ai_whatis.asp,4089
+ML Languages,ai_languages.asp,4193
+ML JavaScript,ai_javascript.asp,4525
+ML Examples,ai_examples.asp,4297
+ML Linear Graphs,ai_linear_graphs.asp,2714
+ML Scatter Plots,ai_scatter_plots.asp,2644
+ML Perceptrons,ai_perceptrons.asp,7161
+ML Recognition,ai_recognition.asp,3528
+ML Training,ai_training.asp,3657
+ML Testing,ai_perceptron_testing.asp,2497
+ML Learning,ai_learning.asp,4413
+ML Terminology,ai_ml_terminology.asp,4562
+ML Data,ai_data.asp,4601
+ML Clustering,ai_clustering.asp,3543
+ML Regressions,ai_regressions.asp,3235
+ML Deep Learning,ai_neural_networks.asp,4969
+ML Brain.js,ai_brainjs.asp,3105
+TFJS Tutorial,ai_tensorflow_intro.asp,4217
+TFJS Operations,ai_tensorflow_operations.asp,2806
+TFJS Models,ai_tensorflow_model.asp,3826
+TFJS Visor,ai_tensorflow_visor.asp,2564
+Ex1 Intro,ai_tensorflow_example_2d.asp,2616
+Ex1 Data,ai_tensorflow_data.asp,3066
+Ex1 Model,ai_tensorflow_modelling.asp,3728
+Ex1 Training,ai_tensorflow_training.asp,2657
+Ex2 Intro,ai_tensorflow_example_houses.asp,2616
+Ex2 Data,ai_tensorflow_ex2_data.asp,3118
+Ex2 Model,ai_tensorflow_ex2_model.asp,3723
+Ex2 Training,ai_tensorflow_ex2_training.asp,2657
+Graph Intro,ai_graphics.asp,2578
+Graph Canvas,ai_canvas.asp,2605
+Graph Plotly.js,ai_plotly.asp,2626
+Graph Chart.js,ai_chartjs.asp,3117
+Graph Google,ai_google_chart.asp,2879
+Graph D3.js,ai_d3js.asp,2455
+History of Intelligence,ai_history_brain.asp,3968
+History of Languages,ai_history_languages.asp,3528
+History of Numbers,ai_history_numbers.asp,5817
+History of Computing,ai_history_computers.asp,4716
+History of Robots,ai_robots.asp,4193
+History of AI,ai_history.asp,3028
+Job Replacements,ai_job_replacement.asp,4405
+Theory of Mind,ai_mind.asp,4939
+Mathematics,ai_mathematics.asp,3256
+Linear Functions,ai_linear.asp,2922
+Linear Algebra,ai_algebra.asp,3600
+Vectors,ai_vectors.asp,3330
+Matrices,ai_matrices.asp,4768
+Tensors,ai_tensors.asp,3193
+Statistics,ai_statistics.asp,3478
+Descriptive,ai_statistics_descriptive.asp,3171
+Variability,ai_variance.asp,3016
+Distribution,ai_distribution.asp,4462
+Probability,ai_probability.asp,3676

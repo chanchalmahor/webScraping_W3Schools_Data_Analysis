@@ -1,0 +1,209 @@
+Title,Path,Score
+Python HOME,default.asp,3451
+Python Intro,python_intro.asp,2309
+Python Get Started,python_getstarted.asp,4111
+Python Syntax,python_syntax.asp,3335
+Python Comments,python_comments.asp,3100
+Python Variables,python_variables.asp,2753
+Python Variables,python_variables.asp,2753
+Variable Names,python_variables_names.asp,2698
+Assign Multiple Values,python_variables_multiple.asp,2634
+Output Variables,python_variables_output.asp,2809
+Global Variables,python_variables_global.asp,3254
+Variable Exercises,python_variables_exercises.asp,2404
+Python Data Types,python_datatypes.asp,2674
+Python Numbers,python_numbers.asp,3212
+Python Casting,python_casting.asp,2501
+Python Strings,python_strings.asp,3923
+Python Strings,python_strings.asp,3923
+Slicing Strings,python_strings_slicing.asp,2821
+Modify Strings,python_strings_modify.asp,2900
+Concatenate Strings,python_strings_concatenate.asp,2341
+Format Strings,python_strings_format.asp,3181
+Escape Characters,python_strings_escape.asp,2732
+String Methods,python_strings_methods.asp,2339
+String Exercises,python_strings_exercises.asp,2399
+Python Booleans,python_booleans.asp,3791
+Python Operators,python_operators.asp,3533
+Python Lists,python_lists.asp,4126
+Python Lists,python_lists.asp,4126
+Access List Items,python_lists_access.asp,3381
+Change List Items,python_lists_change.asp,3331
+Add List Items,python_lists_add.asp,2847
+Remove List Items,python_lists_remove.asp,2805
+Loop Lists,python_lists_loop.asp,3179
+List Comprehension,python_lists_comprehension.asp,3694
+Sort Lists,python_lists_sort.asp,3242
+Copy Lists,python_lists_copy.asp,2670
+Join Lists,python_lists_join.asp,2609
+List Methods,python_lists_methods.asp,2255
+List Exercises,python_lists_exercises.asp,2400
+Python Tuples,python_tuples.asp,4152
+Python Tuples,python_tuples.asp,4152
+Access Tuples,python_tuples_access.asp,3392
+Update Tuples,python_tuples_update.asp,3702
+Unpack Tuples,python_tuples_unpack.asp,3004
+Loop Tuples,python_tuples_loop.asp,2931
+Join Tuples,python_tuples_join.asp,2389
+Tuple Methods,python_tuples_methods.asp,2251
+Tuple Exercises,python_tuples_exercises.asp,2398
+Python Sets,python_sets.asp,4445
+Python Sets,python_sets.asp,4445
+Access Set Items,python_sets_access.asp,2591
+Add Set Items,python_sets_add.asp,2628
+Remove Set Items,python_sets_remove.asp,2914
+Loop Sets,python_sets_loop.asp,2288
+Join Sets,python_sets_join.asp,5618
+Set Methods,python_sets_methods.asp,2254
+Set Exercises,python_sets_exercises.asp,2394
+Python Dictionaries,python_dictionaries.asp,4260
+Python Dictionaries,python_dictionaries.asp,4260
+Access Items,python_dictionaries_access.asp,3722
+Change Items,python_dictionaries_change.asp,2511
+Add Items,python_dictionaries_add.asp,2563
+Remove Items,python_dictionaries_remove.asp,2588
+Loop Dictionaries,python_dictionaries_loop.asp,2662
+Copy Dictionaries,python_dictionaries_copy.asp,2614
+Nested Dictionaries,python_dictionaries_nested.asp,2760
+Dictionary Methods,python_dictionaries_methods.asp,2262
+Dictionary Exercises,python_dictionaries_exercises.asp,2411
+Python If...Else,python_conditions.asp,4477
+Python Match,python_match.asp,2926
+Python While Loops,python_while_loops.asp,2928
+Python For Loops,python_for_loops.asp,4382
+Python Functions,python_functions.asp,6873
+Python Lambda,python_lambda.asp,3172
+Python Arrays,python_arrays.asp,4030
+Python OOP,python_oop.asp,2855
+Python Classes/Objects,python_classes.asp,4640
+Python Inheritance,python_inheritance.asp,4700
+Python Iterators,python_iterators.asp,4107
+Python Polymorphism,python_polymorphism.asp,3711
+Python Scope,python_scope.asp,3920
+Python Modules,python_modules.asp,3819
+Python Dates,python_datetime.asp,3339
+Python Math,python_math.asp,3275
+Python JSON,python_json.asp,3607
+Python RegEx,python_regex.asp,4989
+Python PIP,python_pip.asp,3473
+Python Try...Except,python_try_except.asp,3941
+Python String Formatting,python_string_formatting.asp,5056
+Python User Input,python_user_input.asp,3518
+Python VirtualEnv,python_virtualenv.asp,5289
+Python File Handling,python_file_handling.asp,3255
+Python Read Files,python_file_open.asp,3531
+Python Write/Create Files,python_file_write.asp,3029
+Python Delete Files,python_file_remove.asp,2556
+NumPy Tutorial,numpy/default.asp,2838
+Pandas Tutorial,pandas/default.asp,2774
+SciPy Tutorial,scipy/index.php,2738
+Django Tutorial,/django/index.php,24
+Matplotlib Intro,matplotlib_intro.asp,2617
+Matplotlib Get Started,matplotlib_getting_started.asp,2693
+Matplotlib Pyplot,matplotlib_pyplot.asp,2478
+Matplotlib Plotting,matplotlib_plotting.asp,3512
+Matplotlib Markers,matplotlib_markers.asp,3470
+Matplotlib Line,matplotlib_line.asp,3439
+Matplotlib Labels,matplotlib_labels.asp,2767
+Matplotlib Grid,matplotlib_grid.asp,2690
+Matplotlib Subplot,matplotlib_subplot.asp,3036
+Matplotlib Scatter,matplotlib_scatter.asp,5026
+Matplotlib Bars,matplotlib_bars.asp,3098
+Matplotlib Histograms,matplotlib_histograms.asp,3358
+Matplotlib Pie Charts,matplotlib_pie_charts.asp,3966
+Getting Started,python_ml_getting_started.asp,4345
+Mean Median Mode,python_ml_mean_median_mode.asp,3724
+Standard Deviation,python_ml_standard_deviation.asp,4733
+Percentile,python_ml_percentile.asp,2761
+Data Distribution,python_ml_data_distribution.asp,3521
+Normal Data Distribution,python_ml_normal_data_distribution.asp,3195
+Scatter Plot,python_ml_scatterplot.asp,3748
+Linear Regression,python_ml_linear_regression.asp,5532
+Polynomial Regression,python_ml_polynomial_regression.asp,5277
+Multiple Regression,python_ml_multiple_regression.asp,5475
+Scale,python_ml_scale.asp,4038
+Train/Test,python_ml_train_test.asp,5548
+Decision Tree,python_ml_decision_tree.asp,7915
+Confusion Matrix,python_ml_confusion_matrix.asp,5562
+Hierarchical Clustering,python_ml_hierarchial_clustering.asp,5617
+Logistic Regression,python_ml_logistic_regression.asp,5840
+Grid Search,python_ml_grid_search.asp,5753
+Categorical Data,python_ml_preprocessing.asp,5792
+K-means,python_ml_k-means.asp,4849
+Bootstrap Aggregation,python_ml_bagging.asp,9118
+Cross Validation,python_ml_cross_validation.asp,5299
+AUC - ROC Curve,python_ml_auc_roc.asp,5261
+K-nearest neighbors,python_ml_knn.asp,5744
+Python DSA,python_dsa.asp,3030
+Lists and Arrays,python_dsa_lists.asp,4022
+Stacks,python_dsa_stacks.asp,4453
+Queues,python_dsa_queues.asp,4185
+Linked Lists,python_dsa_linkedlists.asp,8985
+Hash Tables,python_dsa_hashtables.asp,7168
+Trees,python_dsa_trees.asp,3840
+Binary Trees,python_dsa_binarytrees.asp,8756
+Binary Search Trees,python_dsa_binarysearchtrees.asp,8853
+AVL Trees,python_dsa_avltrees.asp,12880
+Graphs,python_dsa_graphs.asp,6022
+Linear Search,python_dsa_linearsearch.asp,3314
+Binary Search,python_dsa_binarysearch.asp,4666
+Bubble Sort,python_dsa_bubblesort.asp,4565
+Selection Sort,python_dsa_selectionsort.asp,5233
+Insertion Sort,python_dsa_insertionsort.asp,6034
+Quick Sort,python_dsa_quicksort.asp,5734
+Counting Sort,python_dsa_countingsort.asp,5998
+Radix Sort,python_dsa_radixsort.asp,7781
+Merge Sort,python_dsa_mergesort.asp,7158
+MySQL Get Started,python_mysql_getstarted.asp,3325
+MySQL Create Database,python_mysql_create_db.asp,2705
+MySQL Create Table,python_mysql_create_table.asp,3030
+MySQL Insert,python_mysql_insert.asp,2829
+MySQL Select,python_mysql_select.asp,2714
+MySQL Where,python_mysql_where.asp,2847
+MySQL Order By,python_mysql_orderby.asp,2553
+MySQL Delete,python_mysql_delete.asp,2976
+MySQL Drop Table,python_mysql_drop_table.asp,2488
+MySQL Update,python_mysql_update.asp,2989
+MySQL Limit,python_mysql_limit.asp,2483
+MySQL Join,python_mysql_join.asp,3210
+MongoDB Get Started,python_mongodb_getstarted.asp,3299
+MongoDB Create DB,python_mongodb_create_db.asp,3160
+MongoDB Collection,python_mongodb_create_collection.asp,3076
+MongoDB Insert,python_mongodb_insert.asp,3549
+MongoDB Find,python_mongodb_find.asp,3609
+MongoDB Query,python_mongodb_query.asp,3013
+MongoDB Sort,python_mongodb_sort.asp,2591
+MongoDB Delete,python_mongodb_delete.asp,2851
+MongoDB Drop Collection,python_mongodb_drop_collection.asp,2435
+MongoDB Update,python_mongodb_update.asp,2755
+MongoDB Limit,python_mongodb_limit.asp,2421
+Python Overview,python_reference.asp,2248
+Python Built-in Functions,python_ref_functions.asp,2230
+Python String Methods,python_ref_string.asp,2477
+Python List Methods,python_ref_list.asp,2460
+Python Dictionary Methods,python_ref_dictionary.asp,2326
+Python Tuple Methods,python_ref_tuple.asp,2303
+Python Set Methods,python_ref_set.asp,2302
+Python File Methods,python_ref_file.asp,2318
+Python Keywords,python_ref_keywords.asp,2325
+Python Exceptions,python_ref_exceptions.asp,2268
+Python Glossary,python_ref_glossary.asp,2259
+Random Module,module_random.asp,2297
+Requests Module,module_requests.asp,2494
+Statistics Module,module_statistics.asp,2335
+Math Module,module_math.asp,2312
+cMath Module,module_cmath.asp,2640
+Remove List Duplicates,python_howto_remove_duplicates.asp,3037
+Reverse a String,python_howto_reverse_string.asp,3189
+Add Two Numbers,python_howto_add_two_numbers.asp,2379
+Python Examples,python_examples.asp,2708
+Python Compiler,python_compiler.asp,4220
+Python Exercises,python_exercises.asp,2940
+Python Quiz,python_quiz.asp,2692
+Python Server,python_server.asp,3885
+Python Syllabus,python_syllabus.asp,4659
+Python Study Plan,python_study_plan.asp,4336
+Python Interview Q&A,python_interview_questions.asp,2980
+Python Bootcamp,python_bootcamp.asp,4437
+Python Certificate,python_exam.asp,4614
+Python Training,python_training.asp,5357

@@ -1,0 +1,908 @@
+Title,Path,Score
+PHP HOME,default.asp,3159
+PHP Intro,php_intro.asp,2768
+PHP Install,php_install.asp,2935
+PHP Syntax,php_syntax.asp,3223
+PHP Comments,php_comments.asp,2849
+PHP Comments,php_comments.asp,2849
+PHP Multiline Comments,php_comments_multiline.asp,2636
+PHP Variables,php_variables.asp,4582
+Variables,php_variables.asp,4582
+Variables Scope,php_variables_scope.asp,3652
+PHP Echo / Print,php_echo_print.asp,3833
+PHP Data Types,php_datatypes.asp,5299
+PHP Strings,php_string.asp,3684
+PHP Strings,php_string.asp,3684
+Modify Strings,php_string_modify.asp,3168
+Concatenate Strings,php_string_concatenate.asp,2669
+Slicing Strings,php_string_slicing.asp,3080
+Escape Characters,php_string_escape.asp,2534
+PHP Numbers,php_numbers.asp,4842
+PHP Casting,php_casting.asp,3532
+PHP Math,php_math.asp,3075
+PHP Constants,php_constants.asp,3062
+PHP Magic Constants,php_magic_constants.asp,2588
+PHP Operators,php_operators.asp,3182
+PHP If...Else...Elseif,php_if_else.asp,2686
+PHP If,php_if_else.asp,2686
+PHP If Operators,php_if_operators.asp,2695
+PHP If...Else,php_if_else_if.asp,2659
+PHP Shorthand if,php_if_shorthand.asp,2459
+PHP Nested if,php_if_nested.asp,2283
+PHP Switch,php_switch.asp,3519
+PHP Loops,php_looping.asp,2690
+Loops,php_looping.asp,2690
+While Loop,php_looping_while.asp,3216
+Do While Loop,php_looping_do_while.asp,3209
+For Loop,php_looping_for.asp,2659
+Foreach Loop,php_looping_foreach.asp,4108
+Break,php_looping_break.asp,2574
+Continue,php_looping_continue.asp,2832
+PHP Functions,php_functions.asp,6406
+PHP Arrays,php_arrays.asp,2986
+Arrays,php_arrays.asp,2986
+Indexed Arrays,php_arrays_indexed.asp,3246
+Associative Arrays,php_arrays_associative.asp,2655
+Create Arrays,php_arrays_create.asp,2914
+Access Array Items,php_arrays_access.asp,3096
+Update Array Items,php_arrays_update.asp,3106
+Add Array Items,php_arrays_add.asp,2648
+Remove Array Items,php_arrays_remove.asp,3702
+Sorting Arrays,php_arrays_sort.asp,3530
+Multidimensional Arrays,php_arrays_multidimensional.asp,3446
+Array Functions,php_arrays_functions.asp,2252
+PHP Superglobals,php_superglobals.asp,2658
+Superglobals,php_superglobals.asp,2658
+$GLOBALS,php_superglobals_globals.asp,3367
+$_SERVER,php_superglobals_server.asp,2444
+$_REQUEST,php_superglobals_request.asp,3450
+$_POST,php_superglobals_post.asp,3576
+$_GET,php_superglobals_get.asp,3443
+PHP RegEx,php_regex.asp,4522
+PHP Form Handling,php_forms.asp,4948
+PHP Form Validation,php_form_validation.asp,6486
+PHP Form Required,php_form_required.asp,3465
+PHP Form URL/E-mail,php_form_url_email.asp,3107
+PHP Form Complete,php_form_complete.asp,2882
+PHP Date and Time,php_date.asp,4589
+PHP Include,php_includes.asp,4409
+PHP File Handling,php_file.asp,3080
+PHP File Open/Read,php_file_open.asp,4224
+PHP File Create/Write,php_file_create.asp,4274
+PHP File Upload,php_file_upload.asp,3675
+PHP Cookies,php_cookies.asp,3643
+PHP Sessions,php_sessions.asp,4467
+PHP Filters,php_filter.asp,4143
+PHP Filters Advanced,php_filter_advanced.asp,2930
+PHP Callback Functions,php_callback_functions.asp,3034
+PHP JSON,php_json.asp,3568
+PHP Exceptions,php_exceptions.asp,3999
+PHP What is OOP,php_oop_what_is.asp,3390
+PHP Classes/Objects,php_oop_classes_objects.asp,3909
+PHP Constructor,php_oop_constructor.asp,2616
+PHP Destructor,php_oop_destructor.asp,2759
+PHP Access Modifiers,php_oop_access_modifiers.asp,3005
+PHP Inheritance,php_oop_inheritance.asp,3796
+PHP Constants,php_oop_constants.asp,2826
+PHP Abstract Classes,php_oop_classes_abstract.asp,3689
+PHP Interfaces,php_oop_interfaces.asp,3449
+PHP Traits,php_oop_traits.asp,3386
+PHP Static Methods,php_oop_static_methods.asp,3043
+PHP Static Properties,php_oop_static_properties.asp,2891
+PHP Namespaces,php_namespaces.asp,3717
+PHP Iterables,php_iterables.asp,3097
+MySQL Database,php_mysql_intro.asp,3299
+MySQL Connect,php_mysql_connect.asp,4309
+MySQL Create DB,php_mysql_create.asp,3139
+MySQL Create Table,php_mysql_create_table.asp,2890
+MySQL Insert Data,php_mysql_insert.asp,2907
+MySQL Get Last ID,php_mysql_insert_lastid.asp,2636
+MySQL Insert Multiple,php_mysql_insert_multiple.asp,2436
+MySQL Prepared,php_mysql_prepared_statements.asp,3405
+MySQL Select Data,php_mysql_select.asp,3370
+MySQL Where,php_mysql_select_where.asp,3458
+MySQL Order By,php_mysql_select_orderby.asp,3597
+MySQL Delete Data,php_mysql_delete.asp,2652
+MySQL Update Data,php_mysql_update.asp,2659
+MySQL Limit Data,php_mysql_select_limit.asp,2975
+PHP XML Parsers,php_xml_parsers.asp,3329
+PHP SimpleXML Parser,php_xml_simplexml_read.asp,3760
+PHP SimpleXML - Get,php_xml_simplexml_get.asp,3263
+PHP XML Expat,php_xml_parser_expat.asp,2824
+PHP XML DOM,php_xml_dom.asp,3418
+AJAX Intro,php_ajax_intro.asp,3381
+AJAX PHP,php_ajax_php.asp,2925
+AJAX Database,php_ajax_database.asp,3079
+AJAX XML,php_ajax_xml.asp,2840
+AJAX Live Search,php_ajax_livesearch.asp,3299
+AJAX Poll,php_ajax_poll.asp,2912
+PHP Examples,php_examples.asp,2918
+PHP Compiler,php_compiler.asp,4028
+PHP Quiz,php_quiz.asp,2674
+PHP Exercises,php_exercises.asp,2995
+PHP Server,php_server.asp,3882
+PHP Syllabus,php_syllabus.asp,4597
+PHP Study Plan,php_study_plan.asp,4343
+PHP Certificate,php_exam.asp,4611
+PHP Overview,php_ref_overview.asp,2364
+PHP Array,php_ref_array.asp,2404
+array(),func_array.asp,2666
+array_change_key_case(),func_array_change_key_case.asp,2523
+array_chunk(),func_array_chunk.asp,2382
+array_column(),func_array_column.asp,2427
+array_combine(),func_array_combine.asp,2464
+array_count_values(),func_array_count_values.asp,2314
+array_diff(),func_array_diff.asp,2591
+array_diff_assoc(),func_array_diff_assoc.asp,2702
+array_diff_key(),func_array_diff_key.asp,2652
+array_diff_uassoc(),func_array_diff_uassoc.asp,2803
+array_diff_ukey(),func_array_diff_ukey.asp,2753
+array_fill(),func_array_fill.asp,2292
+array_fill_keys(),func_array_fill_keys.asp,2331
+array_filter(),func_array_filter.asp,2561
+array_flip(),func_array_flip.asp,2360
+array_intersect(),func_array_intersect.asp,2578
+array_intersect_assoc(),func_array_intersect_assoc.asp,2619
+array_intersect_key(),func_array_intersect_key.asp,2633
+array_intersect_uassoc(),func_array_intersect_uassoc.asp,2786
+array_intersect_ukey(),func_array_intersect_ukey.asp,2740
+array_key_exists(),func_array_key_exists.asp,2653
+array_keys(),func_array_keys.asp,2406
+array_map(),func_array_map.asp,2709
+array_merge(),func_array_merge.asp,3007
+array_merge_recursive(),func_array_merge_recursive.asp,2673
+array_multisort(),func_array_multisort.asp,2910
+array_pad(),func_array_pad.asp,2677
+array_pop(),func_array_pop.asp,2311
+array_product(),func_array_product.asp,2380
+array_push(),func_array_push.asp,2529
+array_rand(),func_array_rand.asp,2482
+array_reduce(),func_array_reduce.asp,2520
+array_replace(),func_array_replace.asp,3255
+array_replace_recursive(),func_array_replace_recursive.asp,3031
+array_reverse(),func_array_reverse.asp,2388
+array_search(),func_array_search.asp,2412
+array_shift(),func_array_shift.asp,2554
+array_slice(),func_array_slice.asp,2662
+array_splice(),func_array_splice.asp,2775
+array_sum(),func_array_sum.asp,2404
+array_udiff(),func_array_udiff.asp,2765
+array_udiff_assoc(),func_array_udiff_assoc.asp,2774
+array_udiff_uassoc(),func_array_udiff_uassoc.asp,2751
+array_uintersect(),func_array_uintersect.asp,2752
+array_uintersect_assoc(),func_array_uintersect_assoc.asp,2768
+array_uintersect_uassoc(),func_array_uintersect_uassoc.asp,2742
+array_unique(),func_array_unique.asp,2490
+array_unshift(),func_array_unshift.asp,2561
+array_values(),func_array_values.asp,2424
+array_walk(),func_array_walk.asp,2718
+array_walk_recursive(),func_array_walk_recursive.asp,2564
+arsort(),func_array_arsort.asp,2576
+asort(),func_array_asort.asp,2571
+compact(),func_array_compact.asp,2481
+count(),func_array_count.asp,2348
+current(),func_array_current.asp,2586
+each(),func_array_each.asp,2760
+end(),func_array_end.asp,2427
+extract(),func_array_extract.asp,2627
+in_array(),func_array_in_array.asp,2470
+key(),func_array_key.asp,2402
+krsort(),func_array_krsort.asp,2570
+ksort(),func_array_ksort.asp,2567
+list(),func_array_list.asp,2447
+natcasesort(),func_array_natcasesort.asp,2605
+natsort(),func_array_natsort.asp,2493
+next(),func_array_next.asp,2429
+pos(),func_array_pos.asp,2632
+prev(),func_array_prev.asp,2439
+range(),func_array_range.asp,2633
+reset(),func_array_reset.asp,2488
+rsort(),func_array_rsort.asp,2579
+shuffle(),func_array_shuffle.asp,2498
+sizeof(),func_array_sizeof.asp,2405
+sort(),func_array_sort.asp,2486
+uasort(),func_array_uasort.asp,2647
+uksort(),func_array_uksort.asp,2606
+usort(),func_array_usort.asp,2608
+PHP Calendar,php_ref_calendar.asp,2725
+cal_days_in_month(),func_cal_cal_days_in_month.asp,2389
+cal_from_jd(),func_cal_cal_from_jd.asp,2375
+cal_info(),func_cal_cal_info.asp,2420
+cal_to_jd(),func_cal_cal_to_jd.asp,2369
+easter_date(),func_cal_easter_date.asp,2485
+easter_days(),func_cal_easter_days.asp,2549
+frenchtojd(),func_cal_frenchtojd.asp,2774
+gregoriantojd(),func_cal_gregoriantojd.asp,2792
+jddayofweek(),func_cal_jddayofweek.asp,2312
+jdmonthname(),func_cal_jdmonthname.asp,2329
+jdtofrench(),func_cal_jdtofrench.asp,2484
+jdtogregorian(),func_cal_jdtogregorian.asp,2458
+jdtojewish(),func_cal_jdtojewish.asp,2414
+jdtojulian(),func_cal_jdtojulian.asp,2440
+jdtounix(),func_cal_jdtounix.asp,2691
+jewishtojd(),func_cal_jewishtojd.asp,2651
+juliantojd(),func_cal_juliantojd.asp,2907
+unixtojd(),func_cal_unixtojd.asp,2514
+PHP Date,php_ref_date.asp,2730
+checkdate(),func_date_checkdate.asp,2328
+date_add(),func_date_date_add.asp,2349
+date_create_from_format(),func_date_create_from_format.asp,2404
+date_create(),func_date_date_create.asp,2460
+date_date_set(),func_date_date_set.asp,2333
+date_default_timezone_get(),func_date_default_timezone_get.asp,2360
+date_default_timezone_set(),func_date_default_timezone_set.asp,2355
+date_diff(),func_date_date_diff.asp,2337
+date_format(),func_date_date_format.asp,2578
+date_get_last_errors(),func_date_get_last_errors.asp,2373
+date_interval_create_from_date_string(),func_date_interval_create_from_date_string.asp,2412
+date_interval_format(),func_date_interval_format.asp,2481
+date_isodate_set(),func_date_isodate_set.asp,2401
+date_modify(),func_date_modify.asp,2301
+date_offset_get(),func_date_offset_get.asp,2371
+date_parse_from_format(),func_date_parse_from_format.asp,2481
+date_parse(),func_date_date_parse.asp,2398
+date_sub(),func_date_date_sub.asp,2363
+date_sun_info(),func_date_sun_info.asp,2686
+date_sunrise(),func_date_sunrise.asp,2496
+date_sunset(),func_date_sunset.asp,2495
+date_time_set(),func_date_time_set.asp,2273
+date_timestamp_get(),func_date_timestamp_get.asp,2330
+date_timestamp_set(),func_date_timestamp_set.asp,2348
+date_timezone_get(),func_date_timezone_get.asp,2350
+date_timezone_set(),func_date_timezone_set.asp,2334
+date(),func_date_date.asp,2457
+getdate(),func_date_getdate.asp,2376
+gettimeofday(),func_date_gettimeofday.asp,2294
+gmdate(),func_date_gmdate.asp,2463
+gmmktime(),func_date_gmmktime.asp,2459
+gmstrftime(),func_date_gmstrftime.asp,2474
+idate(),func_date_idate.asp,2425
+localtime(),func_date_localtime.asp,2362
+microtime(),func_date_microtime.asp,2347
+mktime(),func_date_mktime.asp,2464
+strftime(),func_date_strftime.asp,2471
+strptime(),func_date_strptime.asp,2432
+strtotime(),func_date_strtotime.asp,2872
+time(),func_date_time.asp,2408
+timezone_abbreviations_list(),func_date_timezone_abbreviations_list.asp,2385
+timezone_identifiers_list(),func_date_timezone_identifiers_list.asp,2340
+timezone_location_get(),func_date_timezone_location_get.asp,2348
+timezone_name_from_abbr(),func_date_timezone_name_from_abbr.asp,2334
+timezone_name_get(),func_date_timezone_name_get.asp,2306
+timezone_offset_get(),func_date_timezone_offset_get.asp,2316
+timezone_open(),func_date_timezone_open.asp,2488
+timezone_transitions_get(),func_date_timezone_transitions_get.asp,2470
+timezone_version_get(),func_date_timezone_version_get.asp,2327
+PHP Directory,php_ref_directory.asp,2392
+chdir(),func_directory_chdir.asp,2304
+chroot(),func_directory_chroot.asp,2583
+closedir(),func_directory_closedir.asp,2322
+dir(),func_directory_dir.asp,2383
+getcwd(),func_directory_getcwd.asp,2317
+opendir(),func_directory_opendir.asp,2320
+readdir(),func_directory_readdir.asp,2350
+rewinddir(),func_directory_rewinddir.asp,2394
+scandir(),func_directory_scandir.asp,2371
+PHP Error,php_ref_error.asp,2786
+debug_backtrace(),func_error_debug_backtrace.asp,2456
+debug_print_backtrace(),func_error_debug_print_backtrace.asp,2387
+error_get_last(),func_error_get_last.asp,2381
+error_log(),func_error_log.asp,2373
+error_reporting(),func_error_reporting.asp,2412
+restore_error_handler(),func_error_restore_error_handler.asp,2599
+restore_exception_handler(),func_error_restore_exception_handler.asp,2569
+set_error_handler(),func_error_set_error_handler.asp,2711
+set_exception_handler(),func_error_set_exception_handler.asp,2410
+trigger_error(),func_error_trigger_error.asp,2455
+PHP Exception,php_ref_exception.asp,2501
+Exception(),ref_exception_obj.asp,2368
+getCode(),ref_exception_getcode.asp,2394
+getFile(),ref_exception_getfile.asp,2441
+getMessage(),ref_exception_getmessage.asp,2429
+getLine(),ref_exception_getline.asp,2443
+getPrevious(),ref_exception_getprevious.asp,2446
+getTrace(),ref_exception_gettrace.asp,2615
+getTraceAsString(),ref_exception_gettraceasstring.asp,2615
+PHP Filesystem,php_ref_filesystem.asp,2620
+basename(),func_filesystem_basename.asp,2326
+chgrp(),func_filesystem_chgrp.asp,2313
+chmod(),func_filesystem_chmod.asp,2418
+chown(),func_filesystem_chown.asp,2290
+clearstatcache(),func_filesystem_clearstatcache.asp,2619
+copy(),func_filesystem_copy.asp,2322
+delete(),func_filesystem_delete.asp,2284
+dirname(),func_filesystem_dirname.asp,2333
+disk_free_space(),func_filesystem_disk_free_space.asp,2463
+disk_total_space(),func_filesystem_disk_total_space.asp,2465
+diskfreespace(),func_filesystem_diskfreespace.asp,2262
+fclose(),func_filesystem_fclose.asp,2334
+feof(),func_filesystem_feof.asp,2397
+fflush(),func_filesystem_fflush.asp,2300
+fgetc(),func_filesystem_fgetc.asp,2579
+fgetcsv(),func_filesystem_fgetcsv.asp,2404
+fgets(),func_filesystem_fgets.asp,2309
+fgetss(),func_filesystem_fgetss.asp,2386
+file(),func_filesystem_file.asp,2348
+file_exists(),func_filesystem_file_exists.asp,2372
+file_get_contents(),func_filesystem_file_get_contents.asp,2449
+file_put_contents(),func_filesystem_file_put_contents.asp,2425
+fileatime(),func_filesystem_fileatime.asp,2693
+filectime(),func_filesystem_filectime.asp,2615
+filegroup(),func_filesystem_filegroup.asp,2443
+fileinode(),func_filesystem_fileinode.asp,2376
+filemtime(),func_filesystem_filemtime.asp,2400
+fileowner(),func_filesystem_fileowner.asp,2453
+fileperms(),func_filesystem_fileperms.asp,2416
+filesize(),func_filesystem_filesize.asp,2361
+filetype(),func_filesystem_filetype.asp,2424
+flock(),func_filesystem_flock.asp,2279
+fnmatch(),func_filesystem_fnmatch.asp,2343
+fopen(),func_filesystem_fopen.asp,2721
+fpassthru(),func_filesystem_fpassthru.asp,2733
+fputcsv(),func_filesystem_fputcsv.asp,2352
+fputs(),func_filesystem_fputs.asp,2245
+fread(),func_filesystem_fread.asp,2387
+fscanf(),func_filesystem_fscanf.asp,2676
+fseek(),func_filesystem_fseek.asp,2525
+fstat(),func_filesystem_fstat.asp,2519
+ftell(),func_filesystem_ftell.asp,2354
+ftruncate(),func_filesystem_ftruncate.asp,2360
+fwrite(),func_filesystem_fwrite.asp,2402
+glob(),func_filesystem_glob.asp,2537
+is_dir(),func_filesystem_is_dir.asp,2439
+is_executable(),func_filesystem_is_executable.asp,2445
+is_file(),func_filesystem_is_file.asp,2446
+is_link(),func_filesystem_is_link.asp,2448
+is_readable(),func_filesystem_is_readable.asp,2438
+is_uploaded_file(),func_filesystem_is_uploaded_file.asp,2385
+is_writable(),func_filesystem_is_writable.asp,2438
+is_writeable(),func_filesystem_is_writeable.asp,2257
+lchgrp(),func_filesystem_lchgrp.asp,2421
+lchown(),func_filesystem_lchown.asp,2419
+link(),func_filesystem_link.asp,2251
+linkinfo(),func_filesystem_linkinfo.asp,2333
+lstat(),func_filesystem_lstat.asp,2720
+mkdir(),func_filesystem_mkdir.asp,2464
+move_uploaded_file(),func_filesystem_move_uploaded_file.asp,2423
+parse_ini_file(),func_filesystem_parse_ini_file.asp,2825
+parse_ini_string(),func_filesystem_parse_ini_string.asp,2709
+pathinfo(),func_filesystem_pathinfo.asp,2413
+pclose(),func_filesystem_pclose.asp,2315
+popen(),func_filesystem_popen.asp,2336
+readfile(),func_filesystem_readfile.asp,2392
+readlink(),func_filesystem_readlink.asp,2288
+realpath(),func_filesystem_realpath.asp,2424
+realpath_cache_get(),func_filesystem_realpath_cache_get.asp,2286
+realpath_cache_size(),func_filesystem_realpath_cache_size.asp,2281
+rename(),func_filesystem_rename.asp,2270
+rewind(),func_filesystem_rewind.asp,2355
+rmdir(),func_filesystem_rmdir.asp,2266
+set_file_buffer(),func_filesystem_set_file_buffer.asp,2686
+stat(),func_filesystem_stat.asp,2563
+symlink(),func_filesystem_symlink.asp,2376
+tempnam(),func_filesystem_tempnam.asp,2543
+tmpfile(),func_filesystem_tmpfile.asp,2510
+touch(),func_filesystem_touch.asp,2395
+umask(),func_filesystem_umask.asp,2468
+unlink(),func_filesystem_unlink.asp,2243
+PHP Filter,php_ref_filter.asp,2473
+filter_has_var(),func_filter_has_var.asp,2513
+filter_id(),func_filter_id.asp,2446
+filter_input(),func_filter_input.asp,2541
+filter_input_array(),func_filter_input_array.asp,2590
+filter_list(),func_filter_list.asp,2431
+filter_var(),func_filter_var.asp,2478
+filter_var_array(),func_filter_var_array.asp,2564
+PHP FTP,php_ref_ftp.asp,2904
+ftp_alloc(),func_ftp_alloc.asp,2410
+ftp_cdup(),func_ftp_cdup.asp,2348
+ftp_chdir(),func_ftp_chdir.asp,2329
+ftp_chmod(),func_ftp_chmod.asp,2420
+ftp_close(),func_ftp_close.asp,2305
+ftp_connect(),func_ftp_connect.asp,2402
+ftp_delete(),func_ftp_delete.asp,2302
+ftp_exec(),func_ftp_exec.asp,2342
+ftp_fget(),func_ftp_fget.asp,2388
+ftp_fput(),func_ftp_fput.asp,2361
+ftp_get(),func_ftp_get.asp,2377
+ftp_get_option(),func_ftp_get_option.asp,2342
+ftp_login(),func_ftp_login.asp,2320
+ftp_mdtm(),func_ftp_mdtm.asp,2430
+ftp_mkdir(),func_ftp_mkdir.asp,2319
+ftp_mlsd(),func_ftp_mlsd.asp,2342
+ftp_nb_continue(),func_ftp_nb_continue.asp,2390
+ftp_nb_fget(),func_ftp_nb_fget.asp,2576
+ftp_nb_fput(),func_ftp_nb_fput.asp,2525
+ftp_nb_get(),func_ftp_nb_get.asp,2563
+ftp_nb_put(),func_ftp_nb_put.asp,2498
+ftp_nlist(),func_ftp_nlist.asp,2337
+ftp_pasv(),func_ftp_pasv.asp,2451
+ftp_put(),func_ftp_put.asp,2313
+ftp_pwd(),func_ftp_pwd.asp,2314
+ftp_quit(),func_ftp_quit.asp,2258
+ftp_raw(),func_ftp_raw.asp,2315
+ftp_rawlist(),func_ftp_rawlist.asp,2414
+ftp_rename(),func_ftp_rename.asp,2315
+ftp_rmdir(),func_ftp_rmdir.asp,2420
+ftp_set_option(),func_ftp_set_option.asp,2327
+ftp_site(),func_ftp_site.asp,2544
+ftp_size(),func_ftp_size.asp,2374
+ftp_ssl_connect(),func_ftp_ssl_connect.asp,2497
+ftp_systype(),func_ftp_systype.asp,2371
+PHP JSON,php_ref_json.asp,2588
+json_decode(),func_json_decode.asp,2553
+json_encode(),func_json_encode.asp,2382
+PHP Keywords,php_ref_keywords.asp,2388
+abstract,keyword_abstract.asp,2417
+and,keyword_and.asp,2612
+as,keyword_as.asp,2705
+break,keyword_break.asp,2826
+callable,keyword_callable.asp,2425
+case,keyword_case.asp,2469
+catch,keyword_catch.asp,2489
+class,keyword_class.asp,2325
+clone,keyword_clone.asp,2780
+const,keyword_const.asp,2491
+continue,keyword_continue.asp,2570
+declare,keyword_declare.asp,3070
+default,keyword_default.asp,2487
+do,keyword_do.asp,2459
+echo,keyword_echo.asp,2387
+else,keyword_else.asp,2459
+elseif,keyword_elseif.asp,2562
+empty,keyword_empty.asp,2536
+enddeclare,keyword_enddeclare.asp,2343
+endfor,keyword_endfor.asp,2397
+endforeach,keyword_endforeach.asp,2423
+endif,keyword_endif.asp,2585
+endswitch,keyword_endswitch.asp,2436
+extends,keyword_extends.asp,2482
+final,keyword_final.asp,2440
+finally,keyword_finally.asp,2507
+fn,keyword_fn.asp,2468
+for,keyword_for.asp,2399
+foreach,keyword_foreach.asp,2468
+function,keyword_function.asp,2336
+global,keyword_global.asp,2392
+if,keyword_if.asp,2477
+implements,keyword_implements.asp,2554
+include,keyword_include.asp,2507
+include_once,keyword_include_once.asp,2599
+instanceof,keyword_instanceof.asp,2486
+insteadof,keyword_insteadof.asp,2464
+interface,keyword_interface.asp,2545
+isset,keyword_isset.asp,2684
+list,keyword_list.asp,2587
+namespace,keyword_namespace.asp,2526
+new,keyword_new.asp,2404
+or,keyword_or.asp,2730
+print,keyword_print.asp,2382
+private,keyword_private.asp,2631
+protected,keyword_protected.asp,2636
+public,keyword_public.asp,2541
+require,keyword_require.asp,2501
+require_once,keyword_require_once.asp,2593
+return,keyword_return.asp,2644
+static,keyword_static.asp,2716
+switch,keyword_switch.asp,2528
+throw,keyword_throw.asp,2565
+trait,keyword_trait.asp,2403
+try,keyword_try.asp,2462
+use,keyword_use.asp,2455
+var,keyword_var.asp,2512
+while,keyword_while.asp,2492
+xor,keyword_xor.asp,2712
+yield,keyword_yield.asp,2512
+yield from,keyword_yield_from.asp,2641
+PHP Libxml,php_ref_libxml.asp,2424
+libxml_clear_errors(),func_libxml_clear_errors.asp,2309
+libxml_disable_entity_loader(),func_libxml_disable_entity_loader.asp,2349
+libxml_get_errors(),func_libxml_get_errors.asp,2339
+libxml_get_last_error(),func_libxml_get_last_error.asp,2347
+libxml_set_external_entity_loader(),func_libxml_set_external_entity_loader.asp,2348
+libxml_set_streams_context(),func_libxml_set_streams_context.asp,2366
+libxml_use_internal_errors(),func_libxml_use_internal_errors.asp,2352
+PHP Mail,php_ref_mail.asp,2611
+ezmlm_hash(),func_mail_ezmlm_hash.asp,2587
+mail(),func_mail_mail.asp,2684
+PHP Math,php_ref_math.asp,2373
+abs(),func_math_abs.asp,2328
+acos(),func_math_acos.asp,2347
+acosh(),func_math_acosh.asp,2341
+asin(),func_math_asin.asp,2344
+asinh(),func_math_asinh.asp,2337
+atan(),func_math_atan.asp,2380
+atan2(),func_math_atan2.asp,2394
+atanh(),func_math_atanh.asp,2343
+base_convert(),func_math_base_convert.asp,2428
+bindec(),func_math_bindec.asp,2367
+ceil(),func_math_ceil.asp,2471
+cos(),func_math_cos.asp,2406
+cosh(),func_math_cosh.asp,2374
+decbin(),func_math_decbin.asp,2367
+dechex(),func_math_dechex.asp,2382
+decoct(),func_math_decoct.asp,2365
+deg2rad(),func_math_deg2rad.asp,2427
+exp(),func_math_exp.asp,2433
+expm1(),func_math_expm1.asp,2267
+floor(),func_math_floor.asp,2498
+fmod(),func_math_fmod.asp,2298
+getrandmax(),func_math_getrandmax.asp,2371
+hexdec(),func_math_hexdec.asp,2382
+hypot(),func_math_hypot.asp,2396
+intdiv(),func_math_intdiv.asp,2294
+is_finite(),func_math_is_finite.asp,2512
+is_infinite(),func_math_is_infinite.asp,2524
+is_nan(),func_math_is_nan.asp,2423
+lcg_value(),func_math_lcg_value.asp,2351
+log(),func_math_log.asp,2357
+log10(),func_math_log10.asp,2325
+log1p(),func_math_log1p.asp,2380
+max(),func_math_max.asp,2362
+min(),func_math_min.asp,2359
+mt_getrandmax(),func_math_mt_getrandmax.asp,2379
+mt_rand(),func_math_mt_rand.asp,2417
+mt_srand(),func_math_mt_srand.asp,2320
+octdec(),func_math_octdec.asp,2365
+pi(),func_math_pi.asp,2325
+pow(),func_math_pow.asp,2284
+rad2deg(),func_math_rad2deg.asp,2382
+rand(),func_math_rand.asp,2455
+round(),func_math_round.asp,2496
+sin(),func_math_sin.asp,2297
+sinh(),func_math_sinh.asp,2371
+sqrt(),func_math_sqrt.asp,2312
+srand(),func_math_srand.asp,2424
+tan(),func_math_tan.asp,2303
+tanh(),func_math_tanh.asp,2361
+PHP Misc,php_ref_misc.asp,2493
+connection_aborted(),func_misc_connection_aborted.asp,2379
+connection_status(),func_misc_connection_status.asp,2351
+connection_timeout(),func_misc_connection_timeout.asp,2367
+constant(),func_misc_constant.asp,2350
+define(),func_misc_define.asp,2358
+defined(),func_misc_defined.asp,2295
+die(),func_misc_die.asp,2313
+eval(),func_misc_eval.asp,2539
+exit(),func_misc_exit.asp,2327
+get_browser(),func_misc_get_browser.asp,2402
+__halt_compiler(),func_misc___halt_compiler.asp,2271
+highlight_file(),func_misc_highlight_file.asp,2791
+highlight_string(),func_misc_highlight_string.asp,2591
+hrtime(),func_misc_hrtime.asp,2375
+ignore_user_abort(),func_misc_ignore_user_abort.asp,2437
+pack(),func_misc_pack.asp,2343
+php_strip_whitespace(),func_misc_php_strip_whitespace.asp,2499
+show_source(),func_misc_show_source.asp,2822
+sleep(),func_misc_sleep.asp,2442
+sys_getloadavg(),func_misc_sys_getloadavg.asp,2537
+time_nanosleep(),func_misc_time_nanosleep.asp,2386
+time_sleep_until(),func_misc_time_sleep_until.asp,2335
+uniqid(),func_misc_uniqid.asp,2335
+unpack(),func_misc_unpack.asp,2342
+usleep(),func_misc_usleep.asp,2437
+PHP MySQLi,php_ref_mysqli.asp,2727
+affected_rows,func_mysqli_affected_rows.asp,2534
+autocommit,func_mysqli_autocommit.asp,2689
+change_user,func_mysqli_change_user.asp,2505
+character_set_name,func_mysqli_character_set_name.asp,2512
+close,func_mysqli_close.asp,2441
+commit,func_mysqli_commit.asp,2684
+connect,func_mysqli_connect.asp,2433
+connect_errno,func_mysqli_connect_errno.asp,2497
+connect_error,func_mysqli_connect_error.asp,2520
+data_seek,func_mysqli_data_seek.asp,2351
+debug,func_mysqli_debug.asp,2447
+dump_debug_info,func_mysqli_dump_debug_info.asp,2414
+errno,func_mysqli_errno.asp,2508
+error,func_mysqli_error.asp,2529
+error_list,func_mysqli_error_list.asp,2501
+fetch_all,func_mysqli_fetch_all.asp,2604
+fetch_array,func_mysqli_fetch_array.asp,2580
+fetch_assoc,func_mysqli_fetch_assoc.asp,2508
+fetch_field,func_mysqli_fetch_field.asp,2584
+fetch_field_direct,func_mysqli_fetch_field_direct.asp,2610
+fetch_fields,func_mysqli_fetch_fields.asp,2634
+fetch_lengths,func_mysqli_fetch_lengths.asp,2518
+fetch_object,func_mysqli_fetch_object.asp,2573
+fetch_row,func_mysqli_fetch_row.asp,2440
+field_count,func_mysqli_field_count.asp,2644
+field_seek,func_mysqli_field_seek.asp,2682
+get_charset,func_mysqli_get_charset.asp,2510
+get_client_info,func_mysqli_get_client_info.asp,2353
+get_client_stats,func_mysqli_get_client_stats.asp,2328
+get_client_version,func_mysqli_get_client_version.asp,2518
+get_connection_stats,func_mysqli_get_connection_stats.asp,2345
+get_host_info,func_mysqli_get_host_info.asp,2466
+get_proto_info,func_mysqli_get_proto_info.asp,2404
+get_server_info,func_mysqli_get_server_info.asp,2415
+get_server_version,func_mysqli_get_server_version.asp,2609
+info,func_mysqli_info.asp,2497
+init,func_mysqli_init.asp,2368
+insert_id,func_mysqli_insert_id.asp,2562
+kill,func_mysqli_kill.asp,2522
+more_results,func_mysqli_more_results.asp,2471
+multi_query,func_mysqli_multi_query.asp,2501
+next_result,func_mysqli_next_result.asp,2453
+options,func_mysqli_options.asp,2504
+ping,func_mysqli_ping.asp,2472
+poll,func_mysqli_poll.asp,2278
+prepare,func_mysqli_prepare.asp,2345
+query,func_mysqli_query.asp,2454
+real_connect,func_mysqli_real_connect.asp,2557
+real_escape_string,func_mysqli_real_escape_string.asp,2656
+real_query,func_mysqli_real_query.asp,2445
+reap_async_query,func_mysqli_reap_async_query.asp,2314
+refresh,func_mysqli_refresh.asp,2337
+rollback,func_mysqli_rollback.asp,2758
+select_db,func_mysqli_select_db.asp,2462
+set_charset,func_mysqli_set_charset.asp,2634
+set_local_infile_handler,func_mysqli_set_local_infile_handler.asp,2585
+sqlstate,func_mysqli_sqlstate.asp,2576
+ssl_set,func_mysqli_ssl_set.asp,2675
+stat,func_mysqli_stat.asp,2400
+stmt_init,func_mysqli_stmt_init.asp,2542
+thread_id,func_mysqli_thread_id.asp,2701
+thread_safe,func_mysqli_thread_safe.asp,2309
+use_result,func_mysqli_use_result.asp,2520
+warning_count,func_mysqli_warning_count.asp,2468
+PHP Network,php_ref_network.asp,2463
+checkdnsrr(),func_network_checkdnsrr.asp,2415
+closelog(),func_network_closelog.asp,2320
+dns_check_record(),func_network_dns_check_record.asp,2304
+dns_get_mx(),func_network_dns_get_mx.asp,2331
+dns_get_record(),func_network_dns_get_record.asp,2536
+fsockopen(),func_network_fsockopen.asp,2311
+gethostbyaddr(),func_network_gethostbyaddr.asp,2324
+gethostbyname(),func_network_gethostbyname.asp,2324
+gethostbynamel(),func_network_gethostbynamel.asp,2332
+gethostname(),func_network_gethostname.asp,2309
+getmxrr(),func_network_getmxrr.asp,2352
+getprotobyname(),func_network_getprotobyname.asp,2326
+getprotobynumber(),func_network_getprotobynumber.asp,2330
+getservbyname(),func_network_getservbyname.asp,2336
+getservbyport(),func_network_getservbyport.asp,2329
+header_register_callback(),func_network_header_register_callback.asp,2383
+header_remove(),func_network_header_remove.asp,2365
+header(),func_network_header.asp,2802
+headers_list(),func_network_headers_list.asp,2475
+headers_sent(),func_network_headers_sent.asp,2360
+http_response_code(),func_network_http_response_code.asp,2336
+inet_ntop(),func_network_inet_ntop.asp,2357
+inet_pton(),func_network_inet_pton.asp,2370
+ip2long(),func_network_ip2long.asp,2327
+long2ip(),func_network_long2ip.asp,2360
+openlog(),func_network_openlog.asp,2319
+pfsockopen(),func_network_pfsockopen.asp,2513
+setcookie(),func_network_setcookie.asp,3784
+setrawcookie(),func_network_setrawcookie.asp,3827
+socket_get_status(),func_network_socket_get_status.asp,2294
+socket_set_blocking(),func_network_socket_set_blocking.asp,2296
+socket_set_timeout(),func_network_socket_set_timeout.asp,2295
+syslog(),func_network_syslog.asp,2311
+PHP Output Control,php_ref_output_control.asp,3066
+flush(),ref_output_flush.asp,2445
+ob_clean(),ref_output_ob_clean.asp,2407
+ob_end_clean(),ref_output_ob_end_clean.asp,2413
+ob_end_flush(),ref_output_ob_end_flush.asp,2497
+ob_flush(),ref_output_ob_flush.asp,2510
+ob_get_clean(),ref_output_ob_get_clean.asp,2388
+ob_get_contents(),ref_output_ob_get_contents.asp,2353
+ob_get_flush(),ref_output_ob_get_flush.asp,2521
+ob_get_length(),ref_output_ob_get_length.asp,2479
+ob_get_level(),ref_output_ob_get_level.asp,2506
+ob_gzhandler(),ref_output_ob_gzhandler.asp,2603
+ob_implicit_flush(),ref_output_ob_implicit_flush.asp,2519
+ob_list_handlers(),ref_output_ob_list_handlers.asp,2564
+ob_start(),ref_output_ob_start.asp,2488
+output_add_rewrite_var(),ref_output_add_rewrite_var.asp,2457
+output_reset_rewrite_vars(),ref_output_reset_rewrite_vars.asp,2551
+PHP RegEx,php_ref_regex.asp,2912
+preg_filter(),func_regex_preg_filter.asp,3063
+preg_grep(),func_regex_preg_grep.asp,2368
+preg_last_error(),func_regex_preg_last_error.asp,2416
+preg_match(),func_regex_preg_match.asp,2468
+preg_match_all(),func_regex_preg_match_all.asp,2601
+preg_replace,func_regex_preg_replace.asp,3531
+preg_replace_callback,func_regex_preg_replace_callback.asp,2453
+preg_replace_callback_array,func_regex_preg_replace_callback_array.asp,3021
+preg_split,func_regex_preg_split.asp,2455
+preg_quote,func_regex_preg_quote.asp,2520
+PHP SimpleXML,php_ref_simplexml.asp,2648
+__construct(),func_simplexml__construct.asp,2440
+__tostring(),func_simplexml__tostring.asp,2469
+addAttribute(),func_simplexml_addattribute.asp,2364
+addChild(),func_simplexml_addchild.asp,2359
+asXML(),func_simplexml_asxml.asp,2388
+attributes(),func_simplexml_attributes.asp,2355
+children(),func_simplexml_children.asp,2351
+count(),func_simplexml_count.asp,2317
+getDocNamespaces(),func_simplexml_getdocnamespaces.asp,2415
+getName(),func_simplexml_getname.asp,2327
+getNamespaces(),func_simplexml_getnamespaces.asp,2344
+registerXPathNamespace(),func_simplexml_registerxpathnamespace.asp,2616
+saveXML(),func_simplexml_savexml.asp,2271
+simplexml_import_dom(),func_simplexml_import_dom.asp,2429
+simplexml_load_file(),func_simplexml_load_file.asp,2560
+simplexml_load_string(),func_simplexml_load_string.asp,2529
+xpath(),func_simplexml_xpath.asp,2317
+current(),func_simplexml_current.asp,2342
+getchildren(),func_simplexml_getchildren.asp,2368
+haschildren(),func_simplexml_haschildren.asp,2378
+key(),func_simplexml_key.asp,2418
+next(),func_simplexml_next.asp,2364
+rewind(),func_simplexml_rewind.asp,2331
+valid(),func_simplexml_valid.asp,2473
+PHP Stream,php_ref_stream.asp,2760
+PHP String,php_ref_string.asp,2291
+addcslashes(),func_string_addcslashes.asp,2710
+addslashes(),func_string_addslashes.asp,2860
+bin2hex(),func_string_bin2hex.asp,2455
+chop(),func_string_chop.asp,2520
+chr(),func_string_chr.asp,2613
+chunk_split(),func_string_chunk_split.asp,2489
+convert_cyr_string(),func_string_convert_cyr_string.asp,2439
+convert_uudecode(),func_string_convert_uudecode.asp,2407
+convert_uuencode(),func_string_convert_uuencode.asp,2673
+count_chars(),func_string_count_chars.asp,2847
+crc32(),func_string_crc32.asp,2956
+crypt(),func_string_crypt.asp,3073
+echo(),func_string_echo.asp,3176
+explode(),func_string_explode.asp,2467
+fprint(),func_string_fprintf.asp,3348
+get_html_translation_table(),func_string_get_html_translation_table.asp,2951
+hebrev(),func_string_hebrev.asp,2633
+hebrevc(),func_string_hebrevc.asp,2710
+hex2bin(),func_string_hex2bin.asp,2345
+html_entity_decode(),func_string_html_entity_decode.asp,3087
+htmlentities(),func_string_htmlentities.asp,3214
+htmlspecialchars_decode(),func_string_htmlspecialchars_decode.asp,3008
+htmlspecialchars(),func_string_htmlspecialchars.asp,3190
+implode(),func_string_implode.asp,2703
+join(),func_string_join.asp,2717
+lcfirst(),func_string_lcfirst.asp,2361
+levenshtein(),func_string_levenshtein.asp,2896
+localeconv(),func_string_localeconv.asp,2578
+ltrim(),func_string_ltrim.asp,2688
+md5(),func_string_md5.asp,2962
+md5_file(),func_string_md5_file.asp,3102
+metaphone(),func_string_metaphone.asp,2810
+money_format(),func_string_money_format.asp,3127
+nl_langinfo(),func_string_nl_langinfo.asp,2539
+nl2br(),func_string_nl2br.asp,2654
+number_format(),func_string_number_format.asp,2521
+ord(),func_string_ord.asp,2322
+parse_str(),func_string_parse_str.asp,2523
+print(),func_string_print.asp,2803
+printf(),func_string_printf.asp,3088
+quoted_printable_decode(),func_string_quoted_printable_decode.asp,2745
+quoted_printable_encode(),func_string_quoted_printable_encode.asp,2559
+quotemeta(),func_string_quotemeta.asp,2587
+rtrim(),func_string_rtrim.asp,2692
+setlocale(),func_string_setlocale.asp,2752
+sha1(),func_string_sha1.asp,3065
+sha1_file(),func_string_sha1_file.asp,3219
+similar_text(),func_string_similar_text.asp,2673
+soundex(),func_string_soundex.asp,2731
+sprintf(),func_string_sprintf.asp,3140
+sscanf(),func_string_sscanf.asp,2991
+str_getcsv(),func_string_str_getcsv.asp,2330
+str_ireplace(),func_string_str_ireplace.asp,2698
+str_pad(),func_string_str_pad.asp,2421
+str_repeat(),func_string_str_repeat.asp,2318
+str_replace(),func_string_str_replace.asp,2678
+str_rot13(),func_string_str_rot13.asp,2569
+str_shuffle(),func_string_str_shuffle.asp,2334
+str_split(),func_string_str_split.asp,2336
+str_word_count(),func_string_str_word_count.asp,2547
+strcasecmp(),func_string_strcasecmp.asp,2660
+strchr(),func_string_strchr.asp,2740
+strcmp(),func_string_strcmp.asp,2642
+strcoll(),func_string_strcoll.asp,2502
+strcspn(),func_string_strcspn.asp,2727
+strip_tags(),func_string_strip_tags.asp,2503
+stripcslashes(),func_string_stripcslashes.asp,2435
+stripslashes(),func_string_stripslashes.asp,2410
+stripos(),func_string_stripos.asp,2484
+stristr(),func_string_stristr.asp,2671
+strlen(),func_string_strlen.asp,2354
+strnatcasecmp(),func_string_strnatcasecmp.asp,2665
+strnatcmp(),func_string_strnatcmp.asp,2651
+strncasecmp(),func_string_strncasecmp.asp,2557
+strncmp(),func_string_strncmp.asp,2538
+strpbrk(),func_string_strpbrk.asp,2685
+strpos(),func_string_strpos.asp,2480
+strrchr(),func_string_strrchr.asp,2739
+strrev(),func_string_strrev.asp,2288
+strripos(),func_string_strripos.asp,2450
+strrpos(),func_string_strrpos.asp,2446
+strspn(),func_string_strspn.asp,2726
+strstr(),func_string_strstr.asp,2669
+strtok(),func_string_strtok.asp,2603
+strtolower(),func_string_strtolower.asp,2359
+strtoupper(),func_string_strtoupper.asp,2359
+strtr(),func_string_strtr.asp,2495
+substr(),func_string_substr.asp,2449
+substr_compare(),func_string_substr_compare.asp,2504
+substr_count(),func_string_substr_count.asp,2847
+substr_replace(),func_string_substr_replace.asp,2758
+trim(),func_string_trim.asp,2717
+ucfirst(),func_string_ucfirst.asp,2361
+ucwords(),func_string_ucwords.asp,2502
+vfprintf(),func_string_vfprintf.asp,3457
+vprintf(),func_string_vprintf.asp,3201
+vsprintf(),func_string_vsprintf.asp,3232
+wordwrap(),func_string_wordwrap.asp,2586
+PHP Variable Handling,php_ref_variable_handling.asp,2302
+boolval(),func_var_boolval.asp,2336
+debug_zval_dump(),func_var_debug_zval_dump.asp,2387
+doubleval(),func_var_doubleval.asp,2373
+is_countable(),func_var_is_countable.asp,2488
+empty(),func_var_empty.asp,2508
+floatval(),func_var_floatval.asp,2333
+get_defined_vars(),func_var_get_defined_vars.asp,2347
+get_resource_type(),func_var_get_resource_type.asp,2314
+gettype(),func_var_gettype.asp,2318
+intval(),func_var_intval.asp,2335
+is_array(),func_var_is_array.asp,2433
+is_bool(),func_var_is_bool.asp,2435
+is_callable(),func_var_is_callable.asp,2500
+is_double(),func_var_is_double.asp,2388
+is_float(),func_var_is_float.asp,2440
+is_int(),func_var_is_int.asp,2444
+is_integer(),func_var_is_integer.asp,2391
+is_iterable(),func_var_is_iterable.asp,2487
+is_long(),func_var_is_long.asp,2388
+is_null(),func_var_is_null.asp,2420
+is_numeric(),func_var_is_numeric.asp,2491
+is_object(),func_var_is_object.asp,2430
+is_real(),func_var_is_real.asp,2386
+is_resource(),func_var_is_resource.asp,2525
+is_scalar(),func_var_is_scalar.asp,2537
+is_string(),func_var_is_string.asp,2452
+isset(),func_var_isset.asp,2684
+print_r(),func_var_print_r.asp,2390
+serialize(),func_var_serialize.asp,2493
+settype(),func_var_settype.asp,2323
+strval(),func_var_strval.asp,2333
+unserialize(),func_var_unserialize.asp,2345
+unset(),func_var_unset.asp,2280
+var_dump(),func_var_var_dump.asp,2396
+var_export(),func_var_var_export.asp,2466
+PHP XML Parser,php_ref_xml.asp,3019
+utf8_decode(),func_xml_utf8_decode.asp,2419
+utf8_encode(),func_xml_utf8_encode.asp,2687
+xml_error_string(),func_xml_error_string.asp,2410
+xml_get_current_byte_index(),func_xml_get_current_byte_index.asp,2433
+xml_get_current_column_number(),func_xml_get_current_column_number.asp,2434
+xml_get_current_line_number(),func_xml_get_current_line_number.asp,2430
+xml_get_error_code(),func_xml_get_error_code.asp,2398
+xml_parse(),func_xml_parse.asp,2456
+xml_parse_into_struct(),func_xml_parse_into_struct.asp,2377
+xml_parser_create_ns(),func_xml_parser_create_ns.asp,2503
+xml_parser_create(),func_xml_parser_create.asp,2490
+xml_parser_free(),func_xml_parser_free.asp,2414
+xml_parser_get_option(),func_xml_parser_get_option.asp,2318
+xml_parser_set_option(),func_xml_parser_set_option.asp,2317
+xml_set_character_data_handler(),func_xml_set_character_data_handler.asp,2601
+xml_set_default_handler(),func_xml_set_default_handler.asp,2584
+xml_set_element_handler(),func_xml_set_element_handler.asp,2545
+xml_set_end_namespace_decl_handler(),func_xml_set_end_namespace_decl_handler.asp,2652
+xml_set_external_entity_ref_handler(),func_xml_set_external_entity_ref_handler.asp,2577
+xml_set_notation_decl_handler(),func_xml_set_notation_decl_handler.asp,2570
+xml_set_object(),func_xml_set_object.asp,2328
+xml_set_processing_instruction_handler(),func_xml_set_processing_instruction_handler.asp,2731
+xml_set_start_namespace_decl_handler(),func_xml_set_start_namespace_decl_handler.asp,2496
+xml_set_unparsed_entity_decl_handler(),func_xml_set_unparsed_entity_decl_handler.asp,2575
+PHP Zip,php_ref_zip.asp,2797
+zip_close(),func_zip_close.asp,2335
+zip_entry_close(),func_zip_entry_close.asp,2353
+zip_entry_compressedsize(),func_zip_entry_compressedsize.asp,2462
+zip_entry_compressionmethod(),func_zip_entry_compressionmethod.asp,2466
+zip_entry_filesize(),func_zip_entry_filesize.asp,2446
+zip_entry_name(),func_zip_entry_name.asp,2416
+zip_entry_open(),func_zip_entry_open.asp,2455
+zip_entry_read(),func_zip_entry_read.asp,2440
+zip_open(),func_zip_open.asp,2301
+zip_read(),func_zip_read.asp,2406
+PHP Timezones,php_ref_timezones.asp,2308

@@ -1,0 +1,61 @@
+Title,Path,Score
+R HOME,default.asp,3042
+R Intro,r_intro.asp,2440
+R Get Started,r_get_started.asp,2740
+R Syntax,r_syntax.asp,2395
+Syntax,r_syntax.asp,2395
+Print,r_print.asp,2889
+R Comments,r_comments.asp,2807
+R Variables,r_variables.asp,3557
+Variables,r_variables.asp,3557
+Concatenate Elements,r_variables_concat.asp,2523
+Multiple Variables,r_variables_multiple.asp,2257
+Variable Names,r_variables_name.asp,2233
+R Data Types,r_data_types.asp,2776
+R Numbers,r_numbers.asp,2768
+R Math,r_math.asp,2914
+R Strings,r_strings.asp,3018
+Strings,r_strings.asp,3018
+Escape Characters,r_strings_esc.asp,2769
+R Booleans,r_booleans.asp,2564
+R Operators,r_operators.asp,2960
+R If...Else,r_if_else.asp,3391
+If...Else,r_if_else.asp,3391
+Nested If,r_if_else_nested.asp,2268
+And Or,r_if_else_andor.asp,2469
+R While Loop,r_while_loop.asp,3469
+R For Loop,r_for_loop.asp,3384
+For Loop,r_for_loop.asp,3384
+Nested Loop,r_for_loop_nested.asp,2314
+R Functions,r_functions.asp,3779
+Functions,r_functions.asp,3779
+Nested Functions,r_functions_nested.asp,2893
+Recursion,r_functions_recursion.asp,3140
+Global Variables,r_variables_global.asp,3344
+R Data Structures,r_data_structures.asp,3175
+R Vectors,r_vectors.asp,3787
+R Lists,r_lists.asp,3651
+R Matrices,r_matrices.asp,3987
+R Arrays,r_arrays.asp,3372
+R Data Frames,r_data_frames.asp,3336
+R Factors,r_factors.asp,3279
+R Plot,r_graph_plot.asp,3725
+R Line,r_graph_line.asp,2867
+R Scatterplot,r_graph_scatterplot.asp,3861
+R Pie Charts,r_graph_pie.asp,3183
+R Bars,r_graph_bars.asp,2710
+R Statistics Intro,r_stat_intro.asp,2637
+R Data Set,r_stat_data_set.asp,4564
+R Max and Min,r_stat_max_min.asp,3530
+R Mean Median Mode,r_stat_mean.asp,2497
+R Mean,r_stat_mean.asp,2497
+R Median,r_stat_median.asp,2666
+R Mode,r_stat_mode.asp,2695
+R Percentiles,r_stat_percentiles.asp,2802
+R Examples,r_examples.asp,2204
+R Compiler,r_compiler.asp,2565
+R Exercises,r_exercises.asp,2559
+R Quiz,r_quiz.asp,2624
+R Syllabus,r_syllabus.asp,4471
+R Study Plan,r_study_plan.asp,4306
+R Certificate,r_exam.asp,4607

@@ -1,0 +1,106 @@
+Title,Path,Score
+C HOME,index.php,3250
+C Intro,c_intro.php,2761
+C Get Started,c_getstarted.php,3679
+C Syntax,c_syntax.php,3354
+C Syntax,c_syntax.php,3354
+C Statements,c_statements.php,3256
+C Output,c_output.php,2518
+Print Text,c_output.php,2518
+New Lines,c_newline.php,2644
+C Comments,c_comments.php,2950
+C Variables,c_variables.php,3223
+Create Variables,c_variables.php,3223
+Format Specifiers,c_variables_format.php,3080
+Change Values,c_variables_change.php,2433
+Multiple Variables,c_variables_multiple.php,2340
+Variable Names,c_variables_names.php,2522
+Real-Life Examples,c_variables_reallife.php,2616
+C Data Types,c_data_types.php,2716
+Data Types,c_data_types.php,2716
+Characters,c_data_types_characters.php,3012
+Numbers,c_data_types_numbers.php,3070
+Decimal Precision,c_data_types_dec.php,2510
+Memory Size,c_data_types_sizeof.php,3374
+Real-Life Example,c_data_types_reallife.php,2310
+Type Conversion,c_type_conversion.php,4313
+C Constants,c_constants.php,2777
+C Operators,c_operators.php,3548
+C Booleans,c_booleans.php,3551
+Booleans,c_booleans.php,3551
+Real-Life Examples,c_booleans_reallife.php,2855
+C If...Else,c_conditions.php,2950
+if,c_conditions.php,2950
+else,c_conditions_else.php,2512
+else if,c_conditions_elseif.php,2593
+Short Hand If,c_conditions_short_hand.php,2574
+Real-Life Examples,c_conditions_reallife.php,2455
+C Switch,c_switch.php,2969
+C While Loop,c_while_loop.php,2938
+While Loop,c_while_loop.php,2938
+Do/While Loop,c_do_while_loop.php,3600
+Real-Life Examples,c_while_loop_reallife.php,2728
+C For Loop,c_for_loop.php,2738
+For Loop,c_for_loop.php,2738
+Nested Loops,c_for_loop_nested.php,2540
+Real-Life Examples,c_for_loop_reallife.php,2571
+C Break/Continue,c_break_continue.php,2657
+C Arrays,c_arrays.php,3711
+Arrays,c_arrays.php,3711
+Array Size,c_arrays_size.php,3213
+Real-Life Example,c_arrays_reallife.php,2400
+Multidimensional Arrays,c_arrays_multi.php,3960
+C Strings,c_strings.php,4163
+Strings,c_strings.php,4163
+Special Characters,c_strings_esc.php,2646
+String Functions,c_strings_functions.php,3313
+C User Input,c_user_input.php,3672
+C Memory Address,c_memory_address.php,3220
+C Pointers,c_pointers.php,3949
+Pointers,c_pointers.php,3949
+Pointers & Arrays,c_pointers_arrays.php,4187
+C Functions,c_functions.php,3842
+C Function Parameters,c_functions_parameters.php,4516
+C Scope,c_scope.php,3911
+C Function Declaration,c_functions_decl.php,2914
+C Recursion,c_functions_recursion.php,3331
+C Math Functions,c_math.php,2729
+C Create Files,c_files.php,3400
+C Write To Files,c_files_write.php,3166
+C Read Files,c_files_read.php,3567
+C Structures,c_structs.php,4257
+C Structs & Pointers,c_structs_pointers.php,2773
+C Unions,c_unions.php,3200
+C Enums,c_enums.php,3660
+C Memory Management,c_memory_management.php,3627
+C Allocate Memory,c_memory_allocate.php,6015
+C Access Memory,c_memory_access.php,2767
+C Reallocate Memory,c_memory_reallocate.php,3852
+C Deallocate Memory,c_memory_deallocate.php,4313
+C Memory Example,c_memory_reallife.php,4961
+C Errors,c_errors.php,2879
+C Debugging,c_debugging.php,3948
+C NULL,c_null.php,3014
+C Error Handling,c_error_handling.php,3867
+C Input Validation,c_input_validation.php,2880
+C Date,c_date_time.php,3500
+C Macros,c_macros.php,3573
+C Organize Code,c_organize_code.php,3730
+C Storage Classes,c_storage_classes.php,3354
+C Projects,c_projects.php,3136
+C Reference,c_ref_reference.php,2302
+C Keywords,c_ref_keywords.php,2251
+C <stdio.h>,c_ref_stdio.php,2340
+C <stdlib.h>,c_ref_stdlib.php,2276
+C <string.h>,c_ref_string.php,2356
+C <math.h>,c_ref_math.php,2321
+C <ctype.h>,c_ref_ctype.php,2275
+C <time.h>,c_ref_time.php,2611
+C Examples,c_examples.php,2211
+C Real-Life Examples,c_real_life_examples.php,4836
+C Exercises,c_exercises.php,2951
+C Quiz,c_quiz.php,2614
+C Compiler,c_compiler.php,2570
+C Syllabus,c_syllabus.php,4186
+C Study Plan,c_study_plan.php,4305
+C Certificate,c_exam.php,4613

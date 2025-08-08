@@ -1,0 +1,53 @@
+Title,Path,Score
+Go Home,index.php,2623
+Go Introduction,go_introduction.php,2299
+Go Get Started,go_getting_started.php,3860
+Go Syntax,go_syntax.php,3438
+Go Comments,go_comments.php,3097
+Go Variables,go_variables.php,3881
+Declare Variables,go_variables.php,3881
+Declare Multiple Variables,go_variable_multi.php,2609
+Naming Rules,go_variable_naming_rules.php,2594
+Go Constants,go_constants.php,2925
+Go Output,go_output.php,3020
+Output Functions,go_output.php,3020
+Formatting Verbs,go_formatting_verbs.php,2583
+Go Data Types,go_data_types.php,2558
+Basic Data Types,go_data_types.php,2558
+Boolean,go_boolean_data_type.php,2513
+Integer,go_integer_data_type.php,2890
+Float,go_float_data_type.php,2797
+String,go_string_data_type.php,2310
+Go Arrays,go_arrays.php,3804
+Go Slices,go_slices.php,3963
+Create Slice,go_slices.php,3963
+Modify Slice,go_slices_modify.php,3745
+Go Operators,go_operators.php,2521
+Operators,go_operators.php,2521
+Arithmetic,go_arithmetic_operators.php,2316
+Assignment,go_assignment_operators.php,2438
+Comparison,go_comparison_operators.php,2529
+Logical,go_logical_operators.php,2260
+Bitwise,go_bitwise_operators.php,2229
+Go Conditions,go_conditions.php,2560
+Conditions,go_conditions.php,2560
+if Statement,go_if_statement.php,2790
+if else Statement,go_else_statement.php,2754
+else if Statement,go_elseif_statement.php,2783
+Nested if,go_nested_if.php,2311
+Go Switch,go_switch.php,2816
+Single-case,go_switch.php,2816
+Multi-case,go_switch_multi.php,2330
+Go Loops,go_loops.php,4066
+Go Functions,go_functions.php,3093
+Create/Call Function,go_functions.php,3093
+Parameters/Arguments,go_function_parameters.php,3142
+Function Returns,go_function_returns.php,3422
+Recursion,go_function_recursion.php,3342
+Go Struct,go_struct.php,3033
+Go Maps,go_maps.php,4735
+Go Exercises,go_exercises.php,2617
+Go Compiler,go_compiler.php,2566
+Go Syllabus,go_syllabus.php,3967
+Go Study Plan,go_study_plan.php,4308
+Go Certificate,go_exam.php,4608
